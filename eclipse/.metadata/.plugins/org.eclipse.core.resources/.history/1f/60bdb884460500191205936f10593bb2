@@ -1,0 +1,32 @@
+package fr.mod.luvastv.items;
+
+
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.init.Items;
+import net.minecraft.item.ItemFood;
+import net.minecraft.item.ItemStack;
+import net.minecraft.potion.PotionEffect;
+import net.minecraft.world.World;
+
+public class DeltaniumApple extends ItemFood{
+
+	public DeltaniumApple(int p_i45340_1_, boolean p_i45340_2_) {
+		super(p_i45340_1_, p_i45340_2_);
+
+	}
+
+	
+	protected void onFoodEaten(ItemStack stack, World world, EntityPlayer player) {
+		
+			player.addPotionEffect(new PotionEffect(5, 12000, 0));
+			player.addPotionEffect(new PotionEffect(12, 12000, 0));
+			player.addPotionEffect(new PotionEffect(1, 12000, 0));
+			player.addPotionEffect(new PotionEffect(22, 12000, 5));
+			player.addPotionEffect(new PotionEffect(10, 12000, 0));
+			
+		
+	
+	}
+	
+	
+}

@@ -1,0 +1,25 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.ItemStack;
+
+public class CraftMod {
+
+	public static void craft() {
+		
+		GameRegistry.addShapelessRecipe(new ItemStack(BlockMod.dark_oak_fence, 1), new Object[] { Blocks.fence});
+		GameRegistry.addShapelessRecipe(new ItemStack(BlockMod.birch_fence, 1), new Object[] { BlockMod.dark_oak_fence});
+		GameRegistry.addShapelessRecipe(new ItemStack(BlockMod.jungle_fence, 1), new Object[] { BlockMod.birch_fence});
+		GameRegistry.addShapelessRecipe(new ItemStack(BlockMod.spruce_fence, 1), new Object[] { BlockMod.jungle_fence});
+		GameRegistry.addShapelessRecipe(new ItemStack(BlockMod.acacia_fence, 1), new Object[] { BlockMod.spruce_fence});
+		GameRegistry.addShapelessRecipe(new ItemStack(Blocks.fence, 1), new Object[] { BlockMod.acacia_fence});
+		
+	
+		
+		
+		
+	}
+	
+}

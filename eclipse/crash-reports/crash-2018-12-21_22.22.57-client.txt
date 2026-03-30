@@ -1,0 +1,121 @@
+---- Minecraft Crash Report ----
+// Sorry :(
+
+Time: 21/12/18 22:22
+Description: Rendering item
+
+java.lang.NullPointerException: Rendering item
+	at net.minecraft.item.ItemStack.getItemDamage(ItemStack.java:265)
+	at net.minecraft.client.renderer.entity.RenderItem.renderItemIntoGUI(RenderItem.java:419)
+	at net.minecraft.client.renderer.entity.RenderItem.renderItemAndEffectIntoGUI(RenderItem.java:585)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.func_147051_a(GuiContainerCreative.java:968)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.drawGuiContainerBackgroundLayer(GuiContainerCreative.java:795)
+	at net.minecraft.client.gui.inventory.GuiContainer.drawScreen(GuiContainer.java:93)
+	at net.minecraft.client.renderer.InventoryEffectRenderer.drawScreen(InventoryEffectRenderer.java:44)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.drawScreen(GuiContainerCreative.java:673)
+	at net.minecraft.client.renderer.EntityRenderer.updateCameraAndRender(EntityRenderer.java:1137)
+	at net.minecraft.client.Minecraft.runGameLoop(Minecraft.java:1067)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:962)
+	at net.minecraft.client.main.Main.main(Main.java:164)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+	at net.minecraftforge.gradle.GradleStartCommon.launch(Unknown Source)
+	at GradleStart.main(Unknown Source)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Stacktrace:
+	at net.minecraft.item.ItemStack.getItemDamage(ItemStack.java:265)
+	at net.minecraft.client.renderer.entity.RenderItem.renderItemIntoGUI(RenderItem.java:419)
+
+-- Item being rendered --
+Details:
+	Item Type: null
+	Item Aux: ~~ERROR~~ NullPointerException: null
+	Item NBT: null
+	Item Foil: ~~ERROR~~ NullPointerException: null
+Stacktrace:
+	at net.minecraft.client.renderer.entity.RenderItem.renderItemAndEffectIntoGUI(RenderItem.java:585)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.func_147051_a(GuiContainerCreative.java:968)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.drawGuiContainerBackgroundLayer(GuiContainerCreative.java:795)
+	at net.minecraft.client.gui.inventory.GuiContainer.drawScreen(GuiContainer.java:93)
+	at net.minecraft.client.renderer.InventoryEffectRenderer.drawScreen(InventoryEffectRenderer.java:44)
+	at net.minecraft.client.gui.inventory.GuiContainerCreative.drawScreen(GuiContainerCreative.java:673)
+
+-- Screen render details --
+Details:
+	Screen name: net.minecraft.client.gui.inventory.GuiContainerCreative
+	Mouse location: Scaled: (302, 16). Absolute: (604, 446)
+	Screen size: Scaled: (427, 240). Absolute: (854, 480). Scale factor of 2
+
+-- Affected level --
+Details:
+	Level name: MpServer
+	All players: 1 total; [EntityClientPlayerMP['Player152'/273, l='MpServer', x=228,93, y=70,62, z=-39,50]]
+	Chunk stats: MultiplayerChunkCache: 615, 615
+	Level seed: 0
+	Level generator: ID 00 - default, ver 1. Features enabled: false
+	Level generator options: 
+	Level spawn location: World: (203,64,-2), Chunk: (at 11,4,14 in 12,-1; contains blocks 192,0,-16 to 207,255,-1), Region: (0,-1; contains chunks 0,-32 to 31,-1, blocks 0,0,-512 to 511,255,-1)
+	Level time: 298737 game time, 52878 day time
+	Level dimension: 0
+	Level storage version: 0x00000 - Unknown?
+	Level weather: Rain time: 0 (now: true), thunder time: 0 (now: false)
+	Level game mode: Game mode: creative (ID 1). Hardcore: false. Cheats: false
+	Forced entities: 103 total; [EntityHorse['Horse'/256, l='MpServer', x=308,47, y=66,00, z=-65,16], EntityXPOrb['Experience Orb'/259, l='MpServer', x=316,19, y=68,25, z=18,06], EntityClientPlayerMP['Player152'/273, l='MpServer', x=228,93, y=70,62, z=-39,50], EntityChicken['Chicken'/96, l='MpServer', x=153,41, y=65,00, z=-61,34], EntitySkeleton['Skeleton'/97, l='MpServer', x=151,50, y=36,00, z=-23,50], EntitySkeleton['Skeleton'/98, l='MpServer', x=152,50, y=36,00, z=-22,50], EntityChicken['Chicken'/119, l='MpServer', x=172,59, y=68,00, z=-100,63], EntityItem['item.item.egg'/120, l='MpServer', x=172,28, y=68,13, z=-102,19], EntityChicken['Chicken'/121, l='MpServer', x=167,44, y=69,00, z=-90,41], EntityItem['item.item.egg'/122, l='MpServer', x=167,84, y=69,13, z=-88,72], EntityZombie['Zombie'/123, l='MpServer', x=162,50, y=37,00, z=-9,50], EntitySkeleton['Skeleton'/124, l='MpServer', x=170,50, y=15,00, z=24,50], EntitySkeleton['Skeleton'/125, l='MpServer', x=168,59, y=15,00, z=27,13], EntitySkeleton['Skeleton'/126, l='MpServer', x=170,50, y=15,00, z=23,50], EntityCreeper['Creeper'/127, l='MpServer', x=171,50, y=15,00, z=26,50], EntityCreeper['Creeper'/128, l='MpServer', x=172,50, y=15,00, z=25,50], EntitySkeleton['Skeleton'/129, l='MpServer', x=161,50, y=18,00, z=30,50], EntityHorse['Horse'/130, l='MpServer', x=161,09, y=63,00, z=18,25], EntityHorse['Horse'/131, l='MpServer', x=164,66, y=66,00, z=36,22], EntityHorse['Horse'/132, l='MpServer', x=165,84, y=67,00, z=40,72], EntityChicken['Chicken'/134, l='MpServer', x=186,88, y=66,00, z=-81,47], EntityChicken['Chicken'/135, l='MpServer', x=178,47, y=68,00, z=-90,71], EntityChicken['Chicken'/136, l='MpServer', x=187,38, y=66,00, z=-85,59], EntityItem['item.item.egg'/137, l='MpServer', x=187,88, y=66,13, z=-81,88], EntityZombie['Zombie'/138, l='MpServer', x=189,50, y=27,00, z=-58,50], EntityChicken['Chicken'/139, l='MpServer', x=171,59, y=66,00, z=-57,47], EntityItem['item.item.egg'/140, l='MpServer', x=181,84, y=66,13, z=-55,09], EntitySpider['Spider'/141, l='MpServer', x=187,63, y=39,00, z=-33,38], EntityBat['Bat'/142, l='MpServer', x=181,45, y=38,70, z=-36,63], EntityHorse['Donkey'/143, l='MpServer', x=191,66, y=66,00, z=-5,00], EntityHorse['Horse'/144, l='MpServer', x=183,88, y=64,00, z=-0,06], EntityHorse['Horse'/145, l='MpServer', x=187,13, y=64,00, z=5,41], EntitySkeleton['Skeleton'/146, l='MpServer', x=184,50, y=52,00, z=12,91], EntityChicken['Chicken'/147, l='MpServer', x=185,56, y=67,00, z=-93,56], EntityChicken['Chicken'/148, l='MpServer', x=199,47, y=67,00, z=-105,44], EntityChicken['Chicken'/149, l='MpServer', x=196,53, y=66,00, z=-80,53], EntityChicken['Chicken'/150, l='MpServer', x=194,44, y=66,00, z=-94,53], EntityItem['item.item.egg'/151, l='MpServer', x=192,34, y=66,13, z=-94,81], EntityItem['item.item.egg'/152, l='MpServer', x=198,94, y=66,13, z=-80,44], EntitySkeleton['Skeleton'/153, l='MpServer', x=193,41, y=26,00, z=-59,31], EntityBat['Bat'/154, l='MpServer', x=197,64, y=35,90, z=-47,35], EntityChicken['Chicken'/155, l='MpServer', x=196,91, y=65,49, z=-57,97], EntityItem['item.item.egg'/156, l='MpServer', x=197,16, y=65,13, z=-58,38], EntityHorse['Horse'/157, l='MpServer', x=200,00, y=66,00, z=-53,00], EntitySkeleton['Skeleton'/158, l='MpServer', x=207,50, y=13,00, z=-24,50], EntityHorse['Donkey'/159, l='MpServer', x=193,06, y=67,00, z=-26,94], EntityHorse['Donkey'/160, l='MpServer', x=194,19, y=66,00, z=-3,28], EntitySkeleton['Skeleton'/161, l='MpServer', x=198,50, y=50,00, z=27,97], EntityHorse['Horse'/168, l='MpServer', x=223,88, y=68,00, z=-94,00], EntityCreeper['Creeper'/169, l='MpServer', x=210,59, y=41,00, z=-39,00], EntitySkeleton['Skeleton'/170, l='MpServer', x=211,50, y=13,00, z=-26,50], EntityCreeper['Creeper'/171, l='MpServer', x=213,50, y=58,00, z=36,50], EntityCreeper['Creeper'/172, l='MpServer', x=211,50, y=58,00, z=37,50], EntityZombie['Zombie'/178, l='MpServer', x=236,50, y=28,00, z=-99,50], EntityZombie['Zombie'/179, l='MpServer', x=233,50, y=28,00, z=-102,50], EntitySkeleton['Skeleton'/180, l='MpServer', x=235,50, y=28,00, z=-100,50], EntitySkeleton['Skeleton'/181, l='MpServer', x=234,50, y=27,81, z=-92,72], EntitySkeleton['Skeleton'/182, l='MpServer', x=235,50, y=28,00, z=-101,50], EntityZombie['Zombie'/183, l='MpServer', x=237,03, y=30,00, z=-96,47], EntityBat['Bat'/184, l='MpServer', x=234,43, y=30,43, z=-96,32], EntityCreeper['Creeper'/185, l='MpServer', x=235,50, y=30,00, z=-96,50], EntityBat['Bat'/186, l='MpServer', x=227,29, y=30,28, z=-94,90], EntityBat['Bat'/187, l='MpServer', x=236,25, y=33,10, z=-98,50], EntityCreeper['Creeper'/188, l='MpServer', x=238,50, y=24,00, z=-80,50], EntityCreeper['Creeper'/189, l='MpServer', x=235,44, y=29,00, z=-89,00], EntityCreeper['Creeper'/190, l='MpServer', x=228,53, y=29,00, z=-90,00], EntityBat['Bat'/191, l='MpServer', x=228,45, y=16,00, z=-96,74], EntityCreeper['Creeper'/192, l='MpServer', x=223,74, y=61,14, z=-71,56], EntitySkeleton['Skeleton'/193, l='MpServer', x=227,50, y=37,00, z=-12,50], EntityCreeper['Creeper'/194, l='MpServer', x=229,41, y=32,00, z=-1,00], EntityCreeper['Creeper'/195, l='MpServer', x=232,59, y=32,00, z=4,78], EntityCreeper['Creeper'/196, l='MpServer', x=232,59, y=32,00, z=10,06], EntityCreeper['Creeper'/197, l='MpServer', x=229,70, y=33,00, z=3,23], EntitySkeleton['Skeleton'/208, l='MpServer', x=241,50, y=31,00, z=-113,50], EntityCreeper['Creeper'/209, l='MpServer', x=241,50, y=31,00, z=-116,50], EntityZombie['Zombie'/211, l='MpServer', x=244,50, y=29,00, z=-118,16], EntitySpider['Spider'/212, l='MpServer', x=254,06, y=29,00, z=-113,79], EntityHorse['Horse'/215, l='MpServer', x=247,91, y=67,00, z=-120,50], EntityBat['Bat'/217, l='MpServer', x=248,83, y=29,05, z=-110,43], EntityBat['Bat'/218, l='MpServer', x=240,91, y=29,03, z=-106,29], EntityBat['Bat'/219, l='MpServer', x=253,34, y=26,10, z=-52,25], EntityCreeper['Creeper'/220, l='MpServer', x=248,02, y=33,81, z=16,32], EntityBat['Bat'/221, l='MpServer', x=250,98, y=33,61, z=17,61], EntityCreeper['Creeper'/222, l='MpServer', x=247,13, y=33,00, z=16,50], EntityChicken['Chicken'/227, l='MpServer', x=262,34, y=68,00, z=-114,59], EntityHorse['Horse'/229, l='MpServer', x=253,72, y=68,90, z=-75,47], EntityZombie['Zombie'/233, l='MpServer', x=287,47, y=24,39, z=-97,84], EntityHorse['Horse'/234, l='MpServer', x=270,78, y=66,78, z=-107,97], EntityZombie['Zombie'/235, l='MpServer', x=273,15, y=32,00, z=-50,65], EntitySkeleton['Skeleton'/236, l='MpServer', x=267,42, y=32,00, z=-50,02], EntityCreeper['Creeper'/237, l='MpServer', x=288,06, y=23,00, z=-41,48], EntityZombie['Zombie'/238, l='MpServer', x=292,48, y=25,69, z=-39,33], EntityBat['Bat'/239, l='MpServer', x=284,75, y=26,03, z=-37,59], EntitySkeleton['Skeleton'/240, l='MpServer', x=271,53, y=30,00, z=-3,91], EntityBat['Bat'/241, l='MpServer', x=285,25, y=32,42, z=-13,34], EntityCreeper['Creeper'/242, l='MpServer', x=274,50, y=5,00, z=25,50], EntitySkeleton['Skeleton'/245, l='MpServer', x=295,94, y=54,00, z=-82,59], EntitySpider['Spider'/246, l='MpServer', x=290,50, y=25,00, z=-69,50], EntitySkeleton['Skeleton'/247, l='MpServer', x=299,41, y=53,00, z=-76,69], EntityCreeper['Creeper'/248, l='MpServer', x=295,53, y=22,00, z=-43,66], EntityZombie['Zombie'/249, l='MpServer', x=288,50, y=27,00, z=-33,50], EntitySpider['Spider'/250, l='MpServer', x=288,44, y=24,00, z=-39,81], EntityHorse['Horse'/254, l='MpServer', x=302,89, y=68,00, z=-70,30]]
+	Retry entities: 0 total; []
+	Server brand: fml,forge
+	Server type: Integrated singleplayer server
+Stacktrace:
+	at net.minecraft.client.multiplayer.WorldClient.addWorldInfoToCrashReport(WorldClient.java:415)
+	at net.minecraft.client.Minecraft.addGraphicsAndWorldToCrashReport(Minecraft.java:2566)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:984)
+	at net.minecraft.client.main.Main.main(Main.java:164)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(Unknown Source)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source)
+	at java.lang.reflect.Method.invoke(Unknown Source)
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+	at net.minecraftforge.gradle.GradleStartCommon.launch(Unknown Source)
+	at GradleStart.main(Unknown Source)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.7.10
+	Operating System: Windows 10 (amd64) version 10.0
+	Java Version: 1.8.0_181, Oracle Corporation
+	Java VM Version: Java HotSpot(TM) 64-Bit Server VM (mixed mode), Oracle Corporation
+	Memory: 760675040 bytes (725 MB) / 1038876672 bytes (990 MB) up to 1038876672 bytes (990 MB)
+	JVM Flags: 3 total; -Xincgc -Xmx1024M -Xms1024M
+	AABB Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	IntCache: cache: 0, tcache: 0, allocated: 12, tallocated: 94
+	FML: MCP v9.05 FML v7.10.99.99 Minecraft Forge 10.13.4.1614 4 mods loaded, 4 mods active
+	States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+	UCHIJAAAA	mcp{9.05} [Minecraft Coder Pack] (minecraft.jar) 
+	UCHIJAAAA	FML{7.10.99.99} [Forge Mod Loader] (forgeSrc-1.7.10-10.13.4.1614-1.7.10.jar) 
+	UCHIJAAAA	Forge{10.13.4.1614} [Minecraft Forge] (forgeSrc-1.7.10-10.13.4.1614-1.7.10.jar) 
+	UCHIJAAAA	luvasmod{3.0} [LuvasMod] (bin) 
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.5.0 NVIDIA 378.57' Renderer: 'GeForce GTX 950M/PCIe/SSE2'
+	Launched Version: 1.7.10
+	LWJGL: 2.9.1
+	OpenGL: GeForce GTX 950M/PCIe/SSE2 GL version 4.5.0 NVIDIA 378.57, NVIDIA Corporation
+	GL Caps: Using GL 1.3 multitexturing.
+Using framebuffer objects because OpenGL 3.0 is supported and separate blending is supported.
+Anisotropic filtering is supported and maximum anisotropy is 16.
+Shaders are available because OpenGL 2.1 is supported.
+
+	Is Modded: Definitely; Client brand changed to 'fml,forge'
+	Type: Client (map_client.txt)
+	Resource Packs: [Faithful LuvasMod V3]
+	Current Language: English (US)
+	Profiler Position: N/A (disabled)
+	Vec3 Pool Size: 0 (0 bytes; 0 MB) allocated, 0 (0 bytes; 0 MB) used
+	Anisotropic Filtering: Off (1)

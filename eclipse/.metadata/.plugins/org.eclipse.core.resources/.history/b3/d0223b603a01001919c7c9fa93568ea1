@@ -1,0 +1,5 @@
+package fr.mod.luvastv.crate;
+
+public class TileEntityCrate {
+
+}

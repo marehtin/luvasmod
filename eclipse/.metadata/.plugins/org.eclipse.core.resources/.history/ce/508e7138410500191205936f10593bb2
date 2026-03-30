@@ -1,0 +1,71 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.blocks.BlockBasic;
+import net.minecraftforge.common.util.EnumHelper;
+
+import net.minecraft.block.Block;
+import net.minecraft.block.material.Material;
+
+public class BlockMod {
+
+	public static Block deltanium_ore, deltanium_block;
+	public static Block christmasdeltanium_ore, christmasdeltanium_block;
+	public static Block tungstene_ore, tungstene_block;
+	public static Block iridium_ore, iridium_block;
+	public static Block rubis_ore, rubis_block;
+	public static Block xray_block, gift, christmasbox, book_duplicator, deco,
+	andesite, andesite1, andesite2,
+	amber,
+	marble1, marble2, marble3, marble4
+	
+	
+	
+	;
+	
+	public static void blocks() {
+		
+
+		GameRegistry.registerBlock(marble4, marble4.getUnlocalizedName().substring(5));
+		
+		
+		
+		
+
+		
+
+
+
+		christmasdeltanium_ore = new BlockBasic(Material.rock ).setHardness(5).setBlockName("christmasdeltanium_ore").setBlockTextureName(Reference.MOD_ID + ":christmasdeltanium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(christmasdeltanium_ore, christmasdeltanium_ore.getUnlocalizedName().substring(5));
+		christmasdeltanium_block = new BlockBasic(Material.rock ).setHardness(5).setBlockName("christmasdeltanium_block").setBlockTextureName(Reference.MOD_ID + ":christmasdeltanium_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(christmasdeltanium_block, christmasdeltanium_block.getUnlocalizedName().substring(5));
+		
+		
+		deltanium_ore = new BlockBasic(Material.rock ).setHardness(5).setBlockName("deltanium_ore").setBlockTextureName(Reference.MOD_ID + ":deltanium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(deltanium_ore, deltanium_ore.getUnlocalizedName().substring(5));
+		
+		tungstene_ore = new BlockBasic(Material.rock ).setHardness(5).setBlockName("tungstene_ore").setBlockTextureName(Reference.MOD_ID + ":tungstene_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(tungstene_ore, tungstene_ore.getUnlocalizedName().substring(5));
+		
+		iridium_ore = new BlockBasic(Material.rock ).setHardness(5).setBlockName("iridium_ore").setBlockTextureName(Reference.MOD_ID + ":iridium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(iridium_ore, iridium_ore.getUnlocalizedName().substring(5));
+		
+		rubis_ore = new BlockBasic(Material.rock ).setHardness(5).setBlockName("rubis_ore").setBlockTextureName(Reference.MOD_ID + ":rubis_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(rubis_ore, rubis_ore.getUnlocalizedName().substring(5));
+		
+		deltanium_block = new BlockBasic(Material.rock ).setHardness(5).setBlockName("deltanium_block").setBlockTextureName(Reference.MOD_ID + ":deltanium_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(deltanium_block, deltanium_block.getUnlocalizedName().substring(5));
+		
+		tungstene_block = new BlockBasic(Material.rock ).setHardness(5).setBlockName("tungstene_block").setBlockTextureName(Reference.MOD_ID + ":tungstene_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(tungstene_block, tungstene_block.getUnlocalizedName().substring(5));
+		
+		iridium_block = new BlockBasic(Material.rock ).setHardness(5).setBlockName("iridium_block").setBlockTextureName(Reference.MOD_ID + ":iridium_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(iridium_block, iridium_block.getUnlocalizedName().substring(5));
+		
+		rubis_block = new BlockBasic(Material.rock ).setHardness(5).setBlockName("rubis_block").setBlockTextureName(Reference.MOD_ID + ":rubis_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(rubis_block, rubis_block.getUnlocalizedName().substring(5));
+	}
+}

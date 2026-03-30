@@ -1,0 +1,86 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.items.Armor;
+import fr.mod.luvastv.items.Axe;
+import fr.mod.luvastv.items.Pickaxe;
+import fr.mod.luvastv.items.Shovel;
+import fr.mod.luvastv.items.Sword;
+import net.minecraftforge.common.util.EnumHelper;
+import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.Item;
+import net.minecraft.item.Item.ToolMaterial;
+import net.minecraft.item.ItemArmor;
+import net.minecraft.item.ItemArmor.ArmorMaterial;
+import net.minecraft.item.ItemStack;
+
+public class ItemMod {
+	
+	
+    public static Item.ToolMaterial delakiteMultitool = EnumHelper.addToolMaterial("delakiteMultitool", 5, 6000, 35.0F, 7.0F, 60);
+    public static Item.ToolMaterial delakiteT = EnumHelper.addToolMaterial("delakiteT", 5, 6000, 35.0F, 9.0F, 60);
+    public static ItemArmor.ArmorMaterial delakiteA = EnumHelper.addArmorMaterial("delakiteA", 100, new int[] { 5, 7, 7, 4 }, 60);
+    public static Item.ToolMaterial deltaniumT = EnumHelper.addToolMaterial("Deltanium", 5, 5000, 30.0F, 7.0F, 30);
+    public static ItemArmor.ArmorMaterial deltaniumA = EnumHelper.addArmorMaterial("Deltanium", 95, new int[] { 5, 7, 6, 4 }, 30);
+    public static Item.ToolMaterial tungsteneT = EnumHelper.addToolMaterial("Tungstene", 4, 4000, 25.0F, 6.0F, 30);
+    public static ItemArmor.ArmorMaterial tungsteneA = EnumHelper.addArmorMaterial("Tungstene", 85, new int[] { 4, 6, 6, 4 }, 30);
+    public static Item.ToolMaterial iridiumT = EnumHelper.addToolMaterial("Iridium", 4, 3000, 20.0F, 5.0F, 30);
+    public static ItemArmor.ArmorMaterial iridiumA = EnumHelper.addArmorMaterial("Iridium", 80, new int[] { 4, 6, 5, 3 }, 30);
+    public static Item.ToolMaterial rubisT = EnumHelper.addToolMaterial("Rubis", 4, 2500, 15.0F, 4.0F, 30);
+    public static ItemArmor.ArmorMaterial rubisA = EnumHelper.addArmorMaterial("Rubis", 75, new int[] { 4, 5, 5, 2 }, 30);
+    
+    public static Item amethyst, obsidian_ingot, citrine_brute, citrine_pure, saphir, rubis, topaze, adamantium, luvasite_fragment, luvasite, thaylium,
+	thaylium_sword, thaylium_pickaxe, thaylium_axe, thaylium_shovel, thaylium_helmet, thaylium_chestplate, thaylium_leggings, thaylium_boots,
+	luvasite_sword, luvasite_pickaxe, luvasite_axe, luvasite_shovel, luvasite_helmet, luvasite_chestplate, luvasite_leggings, luvasite_boots,
+	rubis_sword, rubis_pickaxe, rubis_axe, rubis_shovel, rubis_helmet, rubis_chestplate, rubis_leggings, rubis_boots,
+	saphir_sword, saphir_pickaxe, saphir_axe, saphir_shovel, saphir_helmet, saphir_chestplate, saphir_leggings,saphir_boots,
+	obsidian_helmet, obsidian_chestplate, obsidian_leggings, obsidian_boots, obsidian_sword, obsidian_pickaxe, obsidian_axe, obsidian_shovel,
+	magma_bucket, magma_compressed, renforced_luvasite, amethyst_helmet, amethyst_chestplate, amethyst_leggings, amethyst_boots, amethyst_sword, amethyst_pickaxe,
+	amethyst_axe, amethyst_shovel, 
+	citrine_helmet, citrine_chestplate, citrine_leggings, citrine_boots, citrine_sword, citrine_pickaxe, citrine_axe, citrine_shovel,
+	emerald_helmet, emerald_chestplate, emerald_leggings, emerald_boots, emerald_sword, emerald_pickaxe, emerald_axe, emerald_shovel,
+	topaze_helmet, topaze_chestplate, topaze_leggings, topaze_boots, topaze_sword, topaze_pickaxe, topaze_axe, topaze_shovel,
+	adamantium_helmet, adamantium_chestplate, adamantium_leggings, adamantium_boots, adamantium_sword, adamantium_pickaxe, adamantium_axe, adamantium_shovel,
+	fraise, strawberry_seed, thaylium_hammer, god_staff, god_staff_empty, cherryseed, blueberry, blueberry_seed, wings, luvasite_multitool;
+
+
+	
+	public static Item cherry;
+	
+	
+	
+	
+	
+	
+	
+	public static void items() {
+		
+		
+		
+		
+		
+		
+		luvasite_fragment = new Item().setUnlocalizedName("luvasite_fragment").setTextureName(Reference.MOD_ID + ":luvasite_fragment").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(luvasite_fragment, "luvasite_fragment");
+		GameRegistry.addSmelting(BlockMod.luvasite_ore, new ItemStack(luvasite_fragment, 1), 5.0F);
+		
+		adamantium = new Item().setUnlocalizedName("adamantium").setTextureName(Reference.MOD_ID + ":adamantium").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(adamantium, "adamantium");
+		GameRegistry.addSmelting(BlockMod.adamantium_ore, new ItemStack(adamantium, 1), 5.0F);
+		
+		topaze = new Item().setUnlocalizedName("topaze").setTextureName(Reference.MOD_ID + ":topaze").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(topaze, "topaze");
+		GameRegistry.addSmelting(BlockMod.topaze_ore, new ItemStack(topaze, 1), 5.0F);
+		
+		rubis = new Item().setUnlocalizedName("rubis").setTextureName(Reference.MOD_ID + ":rubis").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(rubis, "rubis");
+		GameRegistry.addSmelting(BlockMod.rubis_ore, new ItemStack(rubis, 1), 5.0F);
+		
+		
+	}
+	
+}

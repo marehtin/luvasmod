@@ -1,0 +1,7 @@
+package fr.mod.luvastv.items;
+
+import net.minecraft.init.Items;
+
+public class GodStaff extends Items {
+
+}

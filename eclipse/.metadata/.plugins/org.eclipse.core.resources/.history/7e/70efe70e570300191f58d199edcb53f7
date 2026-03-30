@@ -1,0 +1,7 @@
+package fr.mod.luvastv;
+
+import net.minecraftforge.event.entity.living.LivingEvent.LivingUpdateEvent;
+
+public class LivingUpdateMod extends LivingUpdateEvent {
+
+}

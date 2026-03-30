@@ -1,0 +1,46 @@
+package fr.mod.luvastv;
+
+import java.nio.channels.SelectableChannel;
+import java.nio.channels.SelectionKey;
+
+import com.sun.corba.se.pept.transport.Acceptor;
+import com.sun.corba.se.pept.transport.Connection;
+import com.sun.corba.se.pept.transport.EventHandler;
+import com.sun.corba.se.spi.orbutil.threadpool.Work;
+
+import cpw.mods.fml.common.eventhandler.SubscribeEvent;
+import cpw.mods.fml.common.gameevent.TickEvent.PlayerTickEvent;
+import fr.mod.luvastv.init.ItemMod;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.ItemStack;
+
+public class EventHandlerMod implements EventBus{
+
+	
+	@SubscribeEvent
+
+	public void armorBonus(PlayerTickEvent event, EntityPlayer player){
+		
+		 if(!player.capabilities.isCreativeMode) {
+			 
+			 if (player.getCurrentArmor(0) != null) {
+				 ItemStack boots = player.getCurrentArmor(3);
+
+				 if (boots.getItem() == ItemMod.thaylium_boots)
+				 {
+				 player.fallDistance = 0.0F;
+				 player.capabilities.allowFlying = true;
+				 }
+			 
+			 
+			 }
+		 }
+
+	}
+	
+	
+	
+	
+
+	
+}

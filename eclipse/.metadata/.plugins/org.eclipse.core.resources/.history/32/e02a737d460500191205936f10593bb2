@@ -1,0 +1,24 @@
+package fr.mod.luvastv.blocks;
+
+import net.minecraft.block.Block;
+import net.minecraft.block.material.Material;
+import net.minecraft.init.Blocks;
+import net.minecraft.tileentity.TileEntity;
+import net.minecraft.tileentity.TileEntityFurnace;
+import net.minecraft.world.World;
+
+public class BookDuplicator extends Block{
+
+	public BookDuplicator(Material p_i45394_1_) {
+		super(p_i45394_1_);
+		
+		
+	}
+	
+	
+    public TileEntity createNewTileEntity(World p_149915_1_, int p_149915_2_)
+    {
+        return new TileEntityFurnace();
+    }
+
+}

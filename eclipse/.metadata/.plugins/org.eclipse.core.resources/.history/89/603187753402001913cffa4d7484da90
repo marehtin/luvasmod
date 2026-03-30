@@ -1,0 +1,30 @@
+package fr.mod.luvastv.blocks;
+
+import fr.mod.luvastv.init.BlockMod;
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockBush;
+import net.minecraft.block.material.Material;
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.init.Blocks;
+import net.minecraft.world.World;
+
+public class CherryWood extends BlockBush{
+
+	public CherryWood(Material p_i45394_1_) {
+        super(Material.plants);
+        this.setStepSound(soundTypeGrass); 
+        this.setTickRandomly(true); 
+        this.setBlockBounds(0.0F, 0.0F, 0.0F, 1.0F, 1.0F, 1.0F);
+	}
+
+    public boolean isOpaqueCube()
+    {
+        return false;
+    }
+    
+    protected boolean canPlaceBlockOn(Block ground)
+    {
+        return ground == BlockMod.farm;
+    }
+    
+}

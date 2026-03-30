@@ -1,0 +1,7 @@
+package fr.mod.luvastv.blocks;
+
+import net.minecraft.block.BlockWall;
+
+public class BlockWallMod extends BlockWall {
+
+}

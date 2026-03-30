@@ -1,0 +1,70 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.items.Armor;
+import fr.mod.luvastv.items.Axe;
+import fr.mod.luvastv.items.Pickaxe;
+import fr.mod.luvastv.items.Shovel;
+import fr.mod.luvastv.items.Sword;
+import net.minecraftforge.common.util.EnumHelper;
+import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.Item;
+import net.minecraft.item.Item.ToolMaterial;
+import net.minecraft.item.ItemArmor;
+import net.minecraft.item.ItemArmor.ArmorMaterial;
+import net.minecraft.item.ItemStack;
+
+public class ItemMod {
+	
+	
+    public static Item.ToolMaterial delakiteMultitool = EnumHelper.addToolMaterial("delakiteMultitool", 5, 6000, 35.0F, 7.0F, 60);
+    public static Item.ToolMaterial delakiteT = EnumHelper.addToolMaterial("delakiteT", 5, 6000, 35.0F, 9.0F, 60);
+    public static ItemArmor.ArmorMaterial delakiteA = EnumHelper.addArmorMaterial("delakiteA", 100, new int[] { 5, 7, 7, 4 }, 60);
+    public static Item.ToolMaterial deltaniumT = EnumHelper.addToolMaterial("Deltanium", 5, 5000, 30.0F, 7.0F, 30);
+    public static ItemArmor.ArmorMaterial deltaniumA = EnumHelper.addArmorMaterial("Deltanium", 95, new int[] { 5, 7, 6, 4 }, 30);
+    public static Item.ToolMaterial tungsteneT = EnumHelper.addToolMaterial("Tungstene", 4, 4000, 25.0F, 6.0F, 30);
+    public static ItemArmor.ArmorMaterial tungsteneA = EnumHelper.addArmorMaterial("Tungstene", 85, new int[] { 4, 6, 6, 4 }, 30);
+    public static Item.ToolMaterial iridiumT = EnumHelper.addToolMaterial("Iridium", 4, 3000, 20.0F, 5.0F, 30);
+    public static ItemArmor.ArmorMaterial iridiumA = EnumHelper.addArmorMaterial("Iridium", 80, new int[] { 4, 6, 5, 3 }, 30);
+    public static Item.ToolMaterial rubisT = EnumHelper.addToolMaterial("Rubis", 4, 2500, 15.0F, 4.0F, 30);
+    public static ItemArmor.ArmorMaterial rubisA = EnumHelper.addArmorMaterial("Rubis", 75, new int[] { 4, 5, 5, 2 }, 30);
+    
+	public static Item deltanium, tungstene,iridium,rubis;
+	
+	
+	
+	
+	
+	
+	
+	public static void items() {
+		
+		
+		
+		
+		
+		
+		deltanium = new Item().setUnlocalizedName("deltanium").setTextureName(Reference.MOD_ID + ":deltanium").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(deltanium, "deltanium");
+		GameRegistry.addSmelting(BlockMod.deltanium_ore, new ItemStack(deltanium, 1), 5.0F);
+		
+		tungstene = new Item().setUnlocalizedName("tungstene").setTextureName(Reference.MOD_ID + ":tungstene").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(tungstene, "tungstene");
+		GameRegistry.addSmelting(BlockMod.tungstene_ore, new ItemStack(tungstene, 1), 5.0F);
+		
+		iridium = new Item().setUnlocalizedName("iridium").setTextureName(Reference.MOD_ID + ":iridium").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(iridium, "iridium");
+		GameRegistry.addSmelting(BlockMod.iridium_ore, new ItemStack(iridium, 1), 5.0F);
+		
+		rubis = new Item().setUnlocalizedName("rubis").setTextureName(Reference.MOD_ID + ":rubis").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(rubis, "rubis");
+		GameRegistry.addSmelting(BlockMod.rubis_ore, new ItemStack(rubis, 1), 5.0F);
+		
+		
+	}
+	
+}

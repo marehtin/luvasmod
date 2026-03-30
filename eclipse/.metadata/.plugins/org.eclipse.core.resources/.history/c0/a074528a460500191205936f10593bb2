@@ -1,0 +1,22 @@
+package fr.mod.luvastv.items;
+
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.ItemFood;
+import net.minecraft.item.ItemStack;
+import net.minecraft.potion.Potion;
+import net.minecraft.potion.PotionEffect;
+import net.minecraft.world.World;
+
+public class TungsteneApple
+  extends ItemFood
+{
+  public TungsteneApple(int p_i45340_1_, boolean p_i45340_2_)
+  {
+    super(p_i45340_1_, p_i45340_2_);
+  }
+  
+  protected void onFoodEaten(ItemStack p_77849_1_, World p_77849_2_, EntityPlayer p_77849_3_)
+  {
+	  p_77849_3_.addPotionEffect(new PotionEffect(Potion.digSpeed.getId(), 12000, 1));
+  }
+}

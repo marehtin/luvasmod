@@ -1,0 +1,11 @@
+[22:25:45] [main/INFO]: Setting user: Player399
+[22:25:47] [Client thread/INFO]: LWJGL Version: 2.9.1
+[22:26:00] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:LuvasMod, Faithful LuvasMod V3
+[22:26:01] [Sound Library Loader/INFO]: Sound engine started
+[22:26:07] [Client thread/INFO]: Created: 16x16 textures/blocks-atlas
+[22:26:07] [Client thread/INFO]: Created: 16x16 textures/items-atlas
+[22:26:07] [Client thread/INFO]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:LuvasMod, Faithful LuvasMod V3
+[22:26:08] [Client thread/INFO]: Created: 1024x512 textures/blocks-atlas
+[22:26:09] [Client thread/INFO]: Created: 1024x512 textures/items-atlas
+[22:26:09] [Sound Library Loader/INFO]: Sound engine started
+[22:26:16] [Client thread/INFO]: Stopping!

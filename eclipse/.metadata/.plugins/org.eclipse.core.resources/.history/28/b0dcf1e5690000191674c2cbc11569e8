@@ -1,0 +1,200 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.items.Armor;
+import fr.mod.luvastv.items.Axe;
+import fr.mod.luvastv.items.Pickaxe;
+import fr.mod.luvastv.items.Shovel;
+import fr.mod.luvastv.items.Sword;
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemArmor.ArmorMaterial;
+import net.minecraft.item.ItemFood;
+import net.minecraftforge.common.util.EnumHelper;
+
+public class ItemMod {
+
+	public static Item.ToolMaterial thayliumT = EnumHelper.addToolMaterial("Thaylium", 5, 10000, 35, 96, 100);
+	public static ArmorMaterial thayliumA = EnumHelper.addArmorMaterial("Thaylium", 10000, new int[] { 50, 100, 80, 30 }, 100);
+	public static Item.ToolMaterial luvasiteT = EnumHelper.addToolMaterial("Luvasite", 5, 5000, 30, 20, 100);
+	public static ArmorMaterial luvasiteA = EnumHelper.addArmorMaterial("Luvasite", 5000, new int[] {10 , 20, 15, 8 }, 100);
+	public static Item.ToolMaterial rubisT = EnumHelper.addToolMaterial("Rubis", 5, 4000, 25, 17, 100);
+	public static ArmorMaterial rubisA = EnumHelper.addArmorMaterial("Rubis", 4000, new int[] { 8, 18, 13, 6 }, 100);
+	public static Item.ToolMaterial saphirT = EnumHelper.addToolMaterial("Saphir", 5, 3000, 20, 12, 100);
+	public static ArmorMaterial saphirA = EnumHelper.addArmorMaterial("Saphir", 3000, new int[] { 7, 15, 12, 5 }, 100);
+	public static Item.ToolMaterial citrineT = EnumHelper.addToolMaterial("Citrine", 5, 2500, 15, 9, 100);
+	public static ArmorMaterial citrineA = EnumHelper.addArmorMaterial("Citrine", 2500, new int[] { 6, 12, 10, 4 }, 100);
+	public static Item.ToolMaterial obsidianT = EnumHelper.addToolMaterial("Obsidian", 5, 2000, 12, 7, 100);
+	public static ArmorMaterial obsidianA = EnumHelper.addArmorMaterial("Obsidian", 2000, new int[] { 4, 10, 8, 3 }, 100);
+	public static Item.ToolMaterial amethystT = EnumHelper.addToolMaterial("Amethyst", 5, 2000, 10, 6, 100);
+	public static ArmorMaterial amlethystA = EnumHelper.addArmorMaterial("Amethyst", 2000, new int[] { 4, 8, 6, 3 }, 100);
+	
+	
+	public static Item amethyst, obsidian_ingot, citrine_brute, citrine_pure, saphir, rubis, topaze, adamantium, luvasite_fragment, luvasite, thaylium,
+	thaylium_sword, thaylium_pickaxe, thaylium_axe, thaylium_shovel, thaylium_helmet, thaylium_chestplate, thaylium_leggings, thaylium_boots,
+	luvasite_sword, luvasite_pickaxe, luvasite_axe, luvasite_shovel, luvasite_helmet, luvasite_chestplate, luvasite_leggings, luvasite_boots,
+	rubis_sword, rubis_pickaxe, rubis_axe, rubis_shovel, rubis_helmet, rubis_chestplate, rubis_leggings, rubis_boots,
+	saphir_sword, saphir_pickaxe, saphir_axe, saphir_shovel, saphir_helmet, saphir_chestplate, saphir_leggings,saphir_boots,
+	obsidian_helmet, obsidian_chestplate, obsidian_leggings, obsidian_boots, obsidian_sword, obsidian_pickaxe, obsidian_axe, obsidian_shovel,
+	magma_bucket, magma_compressed, renforced_luvasite, amethyst_helmet, amethyst_chestplate, amethyst_leggings, amethyst_boots, amethyst_sword, amethyst_pickaxe,
+	amethyst_axe, amethyst_shovel, 
+	citrine_helmet, citrine_chestplate, citrine_leggings, citrine_boots, citrine_sword, citrine_pickaxe, citrine_axe, citrine_shovel,
+	emerald_helmet, emerald_chestplate, emerald_leggings, emerald_boots, emerald_sword, emerald_piclaxe, emerald_axe, emerald_shovel,
+	topaze_helmet, topaze_chestplate, topaze_leggings, topaze_boots, topaze_sword, topaze_pickaxe, topaze_axe, topaze_shovel,
+	adamantium_helmet, adamantium_chestplate, adamantium_leggings, adamantium_boots, adamantium_sword, adamantium_pickaxe, adamantium_axe, adamantium_shovel;
+
+	
+	public static Item cherry;
+	
+	
+	public static void init() {
+
+		thaylium_sword = new Sword(thayliumT).setUnlocalizedName("thaylium_sword").setTextureName(Reference.MOD_ID + ":thaylium_sword").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_pickaxe = new Pickaxe(thayliumT).setUnlocalizedName("thaylium_pickaxe").setTextureName(Reference.MOD_ID + ":thaylium_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_axe = new Axe(thayliumT).setUnlocalizedName("thaylium_axe").setTextureName(Reference.MOD_ID + ":thaylium_axe").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_shovel = new Shovel(thayliumT).setUnlocalizedName("thaylium_shovel").setTextureName(Reference.MOD_ID + ":thaylium_shovel").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(thaylium_sword, "thaylium_sword");
+		GameRegistry.registerItem(thaylium_pickaxe, "thaylium_pickaxe");
+		GameRegistry.registerItem(thaylium_axe, "thaylium_axe");
+		GameRegistry.registerItem(thaylium_shovel, "thaylium_shovel");
+		thaylium_helmet = new Armor(thayliumA, 0).setUnlocalizedName("thaylium_helmet").setTextureName(Reference.MOD_ID + ":thaylium_helmet").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_chestplate = new Armor(thayliumA, 1).setUnlocalizedName("thaylium_chestplate").setTextureName(Reference.MOD_ID + ":thaylium_chestplate").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_leggings = new Armor(thayliumA, 2).setUnlocalizedName("thaylium_leggings").setTextureName(Reference.MOD_ID + ":thaylium_leggings").setCreativeTab(LuvasMod.tabLUV);
+		thaylium_boots = new Armor(thayliumA, 3).setUnlocalizedName("thaylium_boots").setTextureName(Reference.MOD_ID + ":thaylium_boots").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(thaylium_helmet, "thaylium_helmet");
+		GameRegistry.registerItem(thaylium_chestplate, "thaylium_chestplate");
+		GameRegistry.registerItem(thaylium_leggings, "thaylium_leggings");
+		GameRegistry.registerItem(thaylium_boots, "thaylium_boots");
+		
+		amethyst = new Item().setUnlocalizedName("amethyst").setTextureName(Reference.MOD_ID + ":amethyst").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(amethyst, "amethyst");
+		citrine_brute = new Item().setUnlocalizedName("citrine_brute").setTextureName(Reference.MOD_ID + ":citrine_brute").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(citrine_brute, "citrine_brute");
+		citrine_pure = new Item().setUnlocalizedName("citrine_pure").setTextureName(Reference.MOD_ID + ":citrine_pure").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(citrine_pure, "citrine_pure");
+		adamantium = new Item().setUnlocalizedName("adamantium").setTextureName(Reference.MOD_ID + ":adamantium").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(adamantium, "adamantium");
+		topaze = new Item().setUnlocalizedName("topaze").setTextureName(Reference.MOD_ID + ":topaze").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(topaze, "topaze");
+		
+		magma_bucket = new Item().setUnlocalizedName("magma_bucket").setTextureName(Reference.MOD_ID + ":magma_bucket").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(magma_bucket, "magma_bucket");
+		magma_compressed = new Item().setUnlocalizedName("magma_compressed").setTextureName(Reference.MOD_ID + ":magma_compressed").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(magma_compressed, "magma_compressed");
+		renforced_luvasite = new Item().setUnlocalizedName("renforced_luvasite").setTextureName(Reference.MOD_ID + ":renforced_luvasite").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerItem(renforced_luvasite, "renforced_luvasite");
+			
+		
+			thaylium = new Item().setUnlocalizedName("thaylium").setTextureName(Reference.MOD_ID + ":thaylium").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(thaylium, "thaylium");
+			
+			luvasite = new Item().setUnlocalizedName("luvasite").setTextureName(Reference.MOD_ID + ":luvasite").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(luvasite, "luvasite");
+			
+			luvasite_fragment = new Item().setUnlocalizedName("luvasite_fragment").setTextureName(Reference.MOD_ID + ":luvasite_fragment").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(luvasite_fragment, "luvasite_fragment");
+			
+			rubis = new Item().setUnlocalizedName("rubis").setTextureName(Reference.MOD_ID + ":rubis").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(rubis, "rubis");
+			
+			saphir = new Item().setUnlocalizedName("saphir").setTextureName(Reference.MOD_ID + ":saphir").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(saphir, "saphir");
+			
+			obsidian_ingot = new Item().setUnlocalizedName("obsidian_ingot").setTextureName(Reference.MOD_ID + ":obsidian_ingot").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(obsidian_ingot, "obsidian_ingot");
+			
+			
+			
+		
+			cherry = new ItemFood(10, false).setUnlocalizedName("cherry").setTextureName(Reference.MOD_ID + ":cherry").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(cherry, "cherry");
+		
+			thaylium_sword = new Sword(thayliumT).setUnlocalizedName("thaylium_sword").setTextureName(Reference.MOD_ID + ":thaylium_sword").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_pickaxe = new Pickaxe(thayliumT).setUnlocalizedName("thaylium_pickaxe").setTextureName(Reference.MOD_ID + ":thaylium_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_axe = new Axe(thayliumT).setUnlocalizedName("thaylium_axe").setTextureName(Reference.MOD_ID + ":thaylium_axe").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_shovel = new Shovel(thayliumT).setUnlocalizedName("thaylium_shovel").setTextureName(Reference.MOD_ID + ":thaylium_shovel").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(thaylium_sword, "thaylium_sword");
+			GameRegistry.registerItem(thaylium_pickaxe, "thaylium_pickaxe");
+			GameRegistry.registerItem(thaylium_axe, "thaylium_axe");
+			GameRegistry.registerItem(thaylium_shovel, "thaylium_shovel");
+			luvasite_sword = new Sword(luvasiteT).setUnlocalizedName("luvasite_sword").setTextureName(Reference.MOD_ID + ":luvasite_sword").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_pickaxe = new Pickaxe(luvasiteT).setUnlocalizedName("luvasite_pickaxe").setTextureName(Reference.MOD_ID + ":luvasite_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_axe = new Axe(luvasiteT).setUnlocalizedName("luvasite_axe").setTextureName(Reference.MOD_ID + ":luvasite_axe").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_shovel = new Shovel(luvasiteT).setUnlocalizedName("luvasite_shovel").setTextureName(Reference.MOD_ID + ":luvasite_shovel").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(luvasite_sword, "luvasite_sword");
+			GameRegistry.registerItem(luvasite_pickaxe, "luvasite_pickaxe");
+			GameRegistry.registerItem(luvasite_axe, "luvasite_axe");
+			GameRegistry.registerItem(luvasite_shovel, "luvasite_shovel");
+			rubis_sword = new Sword(rubisT).setUnlocalizedName("rubis_sword").setTextureName(Reference.MOD_ID + ":rubis_sword").setCreativeTab(LuvasMod.tabLUV);
+			rubis_pickaxe = new Pickaxe(rubisT).setUnlocalizedName("rubis_pickaxe").setTextureName(Reference.MOD_ID + ":rubis_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+			rubis_axe = new Axe(rubisT).setUnlocalizedName("rubis_axe").setTextureName(Reference.MOD_ID + ":rubis_axe").setCreativeTab(LuvasMod.tabLUV);
+			rubis_shovel = new Shovel(rubisT).setUnlocalizedName("rubis_shovel").setTextureName(Reference.MOD_ID + ":rubis_shovel").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(rubis_sword, "rubis_sword");
+			GameRegistry.registerItem(rubis_pickaxe, "rubis_pickaxe");
+			GameRegistry.registerItem(rubis_axe, "rubis_axe");
+			GameRegistry.registerItem(rubis_shovel, "rubis_shovel");
+			saphir_sword = new Sword(saphirT).setUnlocalizedName("saphir_sword").setTextureName(Reference.MOD_ID + ":saphir_sword").setCreativeTab(LuvasMod.tabLUV);
+			saphir_pickaxe = new Pickaxe(saphirT).setUnlocalizedName("saphir_pickaxe").setTextureName(Reference.MOD_ID + ":saphir_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+			saphir_axe = new Axe(saphirT).setUnlocalizedName("saphir_axe").setTextureName(Reference.MOD_ID + ":saphir_axe").setCreativeTab(LuvasMod.tabLUV);
+			saphir_shovel = new Shovel(saphirT).setUnlocalizedName("saphir_shovel").setTextureName(Reference.MOD_ID + ":saphir_shovel").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(saphir_sword, "saphir_sword");
+			GameRegistry.registerItem(saphir_pickaxe, "saphir_pickaxe");
+			GameRegistry.registerItem(saphir_axe, "saphir_axe");
+			GameRegistry.registerItem(saphir_shovel, "saphir_shovel");
+			obsidian_sword = new Sword(obsidianT).setUnlocalizedName("obsidian_sword").setTextureName(Reference.MOD_ID + ":obsidian_sword").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_axe = new Pickaxe(obsidianT).setUnlocalizedName("obsidian_axe").setTextureName(Reference.MOD_ID + ":obsidian_axe").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_pickaxe = new Axe(obsidianT).setUnlocalizedName("obsidian_pickaxe").setTextureName(Reference.MOD_ID + ":obsidian_pickaxe").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_shovel = new Shovel(obsidianT).setUnlocalizedName("obsidian_shovel").setTextureName(Reference.MOD_ID + ":obsidian_shovel").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(obsidian_sword, "obsidian_sword");
+			GameRegistry.registerItem(obsidian_axe, "obsidian_axe");
+			GameRegistry.registerItem(obsidian_pickaxe, "obsidian_pickaxe");
+			GameRegistry.registerItem(obsidian_shovel, "obsidian_shovel");
+			
+			thaylium_helmet = new Armor(thayliumA, 0).setUnlocalizedName("thaylium_helmet").setTextureName(Reference.MOD_ID + ":thaylium_helmet").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_chestplate = new Armor(thayliumA, 1).setUnlocalizedName("thaylium_chestplate").setTextureName(Reference.MOD_ID + ":thaylium_chestplate").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_leggings = new Armor(thayliumA, 2).setUnlocalizedName("thaylium_leggings").setTextureName(Reference.MOD_ID + ":thaylium_leggings").setCreativeTab(LuvasMod.tabLUV);
+			thaylium_boots = new Armor(thayliumA, 3).setUnlocalizedName("thaylium_boots").setTextureName(Reference.MOD_ID + ":thaylium_boots").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(thaylium_helmet, "thaylium_helmet");
+			GameRegistry.registerItem(thaylium_chestplate, "thaylium_chestplate");
+			GameRegistry.registerItem(thaylium_leggings, "thaylium_leggings");
+			GameRegistry.registerItem(thaylium_boots, "thaylium_boots");
+			luvasite_helmet = new Armor(luvasiteA, 0).setUnlocalizedName("luvasite_helmet").setTextureName(Reference.MOD_ID + ":luvasite_helmet").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_chestplate = new Armor(luvasiteA, 1).setUnlocalizedName("luvasite_chestplate").setTextureName(Reference.MOD_ID + ":luvasite_chestplate").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_leggings = new Armor(luvasiteA, 2).setUnlocalizedName("luvasite_leggings").setTextureName(Reference.MOD_ID + ":luvasite_leggings").setCreativeTab(LuvasMod.tabLUV);
+			luvasite_boots = new Armor(luvasiteA, 3).setUnlocalizedName("luvasite_boots").setTextureName(Reference.MOD_ID + ":luvasite_boots").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(luvasite_helmet, "luvasite_helmet");
+			GameRegistry.registerItem(luvasite_chestplate, "luvasite_chestplate");
+			GameRegistry.registerItem(luvasite_leggings, "luvasite_leggings");
+			GameRegistry.registerItem(luvasite_boots, "luvasite_boots");
+			rubis_helmet = new Armor(rubisA, 0).setUnlocalizedName("rubis_helmet").setTextureName(Reference.MOD_ID + ":rubis_helmet").setCreativeTab(LuvasMod.tabLUV);
+			rubis_chestplate = new Armor(rubisA, 1).setUnlocalizedName("rubis_chestplate").setTextureName(Reference.MOD_ID + ":rubis_chestplate").setCreativeTab(LuvasMod.tabLUV);
+			rubis_leggings = new Armor(rubisA, 2).setUnlocalizedName("rubis_leggings").setTextureName(Reference.MOD_ID + ":rubis_leggings").setCreativeTab(LuvasMod.tabLUV);
+			rubis_boots = new Armor(rubisA, 3).setUnlocalizedName("rubis_boots").setTextureName(Reference.MOD_ID + ":rubis_boots").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(rubis_helmet, "rubis_helmet");
+			GameRegistry.registerItem(rubis_chestplate, "rubis_chestplate");
+			GameRegistry.registerItem(rubis_leggings, "rubis_leggings");
+			GameRegistry.registerItem(rubis_boots, "rubis_boots");
+			saphir_helmet = new Armor(saphirA, 0).setUnlocalizedName("saphir_helmet").setTextureName(Reference.MOD_ID + ":saphir_helmet").setCreativeTab(LuvasMod.tabLUV);
+			saphir_chestplate = new Armor(saphirA, 1).setUnlocalizedName("saphir_chestplate").setTextureName(Reference.MOD_ID + ":saphir_chestplate").setCreativeTab(LuvasMod.tabLUV);
+			saphir_leggings = new Armor(saphirA, 2).setUnlocalizedName("saphir_leggings").setTextureName(Reference.MOD_ID + ":saphir_leggings").setCreativeTab(LuvasMod.tabLUV);
+			saphir_boots = new Armor(saphirA, 3).setUnlocalizedName("saphir_boots").setTextureName(Reference.MOD_ID + ":saphir_boots").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(saphir_helmet, "saphir_helmet");
+			GameRegistry.registerItem(saphir_chestplate, "saphir_chestplate");
+			GameRegistry.registerItem(saphir_leggings, "saphir_leggings");
+			GameRegistry.registerItem(saphir_boots, "saphir_boots");
+			obsidian_helmet = new Armor(obsidianA, 0).setUnlocalizedName("obsidian_helmet").setTextureName(Reference.MOD_ID + ":obsidian_helmet").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_chestplate = new Armor(obsidianA, 1).setUnlocalizedName("obsidian_chestplate").setTextureName(Reference.MOD_ID + ":obsidian_chestplate").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_leggings = new Armor(obsidianA, 2).setUnlocalizedName("obsidian_leggings").setTextureName(Reference.MOD_ID + ":obsidian_leggings").setCreativeTab(LuvasMod.tabLUV);
+			obsidian_boots = new Armor(obsidianA, 3).setUnlocalizedName("obsidian_boots").setTextureName(Reference.MOD_ID + ":obsidian_boots").setCreativeTab(LuvasMod.tabLUV);
+			GameRegistry.registerItem(obsidian_helmet, "obsidian_helmet");
+			GameRegistry.registerItem(obsidian_chestplate, "obsidian_chestplate");
+			GameRegistry.registerItem(obsidian_leggings, "obsidian_leggings");
+			GameRegistry.registerItem(obsidian_boots, "obsidian_boots");
+		}
+	
+		
+		
+	}
+

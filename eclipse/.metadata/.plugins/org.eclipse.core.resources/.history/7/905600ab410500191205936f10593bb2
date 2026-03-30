@@ -1,0 +1,487 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import net.minecraftforge.common.util.EnumHelper;
+
+import net.minecraft.init.Blocks;
+import net.minecraft.init.Items;
+import net.minecraft.item.Item;
+import net.minecraft.item.Item.ToolMaterial;
+import net.minecraft.item.ItemArmor;
+import net.minecraft.item.ItemArmor.ArmorMaterial;
+import net.minecraft.item.ItemStack;
+
+public class ItemMod {
+	
+	
+    public static Item.ToolMaterial delakiteMultitool = EnumHelper.addToolMaterial("delakiteMultitool", 5, 6000, 35.0F, 7.0F, 60);
+    public static Item.ToolMaterial delakiteT = EnumHelper.addToolMaterial("delakiteT", 5, 6000, 35.0F, 9.0F, 60);
+    public static ItemArmor.ArmorMaterial delakiteA = EnumHelper.addArmorMaterial("delakiteA", 100, new int[] { 5, 7, 7, 4 }, 60);
+    public static Item.ToolMaterial deltaniumT = EnumHelper.addToolMaterial("Deltanium", 5, 5000, 30.0F, 7.0F, 30);
+    public static ItemArmor.ArmorMaterial deltaniumA = EnumHelper.addArmorMaterial("Deltanium", 95, new int[] { 5, 7, 6, 4 }, 30);
+    public static Item.ToolMaterial tungsteneT = EnumHelper.addToolMaterial("Tungstene", 4, 4000, 25.0F, 6.0F, 30);
+    public static ItemArmor.ArmorMaterial tungsteneA = EnumHelper.addArmorMaterial("Tungstene", 85, new int[] { 4, 6, 6, 4 }, 30);
+    public static Item.ToolMaterial iridiumT = EnumHelper.addToolMaterial("Iridium", 4, 3000, 20.0F, 5.0F, 30);
+    public static ItemArmor.ArmorMaterial iridiumA = EnumHelper.addArmorMaterial("Iridium", 80, new int[] { 4, 6, 5, 3 }, 30);
+    public static Item.ToolMaterial rubisT = EnumHelper.addToolMaterial("Rubis", 4, 2500, 15.0F, 4.0F, 30);
+    public static ItemArmor.ArmorMaterial rubisA = EnumHelper.addArmorMaterial("Rubis", 75, new int[] { 4, 5, 5, 2 }, 30);
+    
+	public static Item delakite, delakite_nugget, delakite_multitool, delakite_sword, delakite_helmet, delakite_chestplate, delakite_leggings, delakite_boots;
+	public static Item deltanium_nugget, deltanium, deltanium_helmet, deltanium_chestplate, deltanium_leggings, deltanium_boots, deltanium_sword, deltanium_axe, deltanium_pickaxe, deltanium_shovel;
+	public static Item christmasdeltanium_nugget, christmasdeltanium, christmasdeltanium_helmet, christmasdeltanium_chestplate, christmasdeltanium_leggings, christmasdeltanium_boots, christmasdeltanium_sword, 
+	christmasdeltanium_axe, christmasdeltanium_pickaxe, christmasdeltanium_shovel, sucredorge;
+	public static Item tungstene_nugget, tungstene, tungstene_helmet, tungstene_chestplate, tungstene_leggings, tungstene_boots, tungstene_sword, tungstene_pickaxe, tungstene_axe, tungstene_shovel;
+	public static Item iridium_nugget, iridium, iridium_helmet, iridium_chestplate, iridium_leggings, iridium_boots, iridium_shovel, iridium_axe, iridium_sword, iridium_pickaxe;
+	public static Item rubis_nugget, rubis, rubis_helmet, rubis_chestplate, rubis_leggings, rubis_boots, rubis_sword, rubis_pickaxe, rubis_axe, rubis_shovel;
+	public static Item renforced_deltanium, dynamite, universe_ring, activated_universe_ring, speed_orb, strenght_orb,
+	heal_orb, ring, speed_ring, strenght_ring, heal_ring, backpack, key_0, key_1, key_2, key_3, key_4, key_5, key_6, key_7, delakite_fragment, delakite_halfingot, deltanium_apple, tungstene_apple, gemme,
+	couronne, couronne_roi, christmas_key, chestradar, huntersword, lumberaxe, minerpickaxe, farmerscythe;
+	public static Item chisel;
+	
+	public static Item artefact, axe1, sword2, scythe3, axe4, sword5, sword6, axe7, scythe8, scythe9, axe10,
+	
+	
+	
+	
+	
+	
+	
+	sword100;
+	
+	public static void items() {
+		
+		huntersword = new Sword(delakiteT).setUnlocalizedName("huntersword").setTextureName(Reference.MOD_ID + ":huntersword").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(huntersword, "huntersword");
+		lumberaxe = new Axe(delakiteT).setUnlocalizedName("lumberaxe").setTextureName(Reference.MOD_ID + ":lumberaxe").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(lumberaxe, "lumberaxe");
+		minerpickaxe = new Pickaxe(delakiteT).setUnlocalizedName("minerpickaxe").setTextureName(Reference.MOD_ID + ":minerpickaxe").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(minerpickaxe, "minerpickaxe");
+		farmerscythe = new Sword(delakiteT).setUnlocalizedName("farmerscythe").setTextureName(Reference.MOD_ID + ":farmerscythe").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(farmerscythe, "farmerscythe");
+		
+		//														MAJ DONJONS 1.15
+		
+		chisel = new Item().setUnlocalizedName("chisel").setTextureName(Reference.MOD_ID + ":chisel").setCreativeTab(DeltaMod.Chisel);
+		GameRegistry.registerItem(chisel, "chisel");
+		
+		artefact = new Item().setUnlocalizedName("artefact").setTextureName(Reference.MOD_ID + ":artefact").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(artefact, "artefact");
+		
+		
+		axe1 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon1").setTextureName(Reference.MOD_ID + ":axe1").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(axe1, "axe1");
+		
+		
+		sword2 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon2").setTextureName(Reference.MOD_ID + ":sword2").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(sword2, "sword2");
+		
+		
+		scythe3 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon3").setTextureName(Reference.MOD_ID + ":scythe3").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(scythe3, "scythe3")
+		
+		;
+		axe4 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon4").setTextureName(Reference.MOD_ID + ":axe4").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(axe4, "axe4");
+		
+		
+		sword5 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon5").setTextureName(Reference.MOD_ID + ":sword5").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(sword5, "sword5");
+		
+		
+		sword6 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon6").setTextureName(Reference.MOD_ID + ":sword6").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(sword6, "sword6");
+		
+		
+		axe7 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon7").setTextureName(Reference.MOD_ID + ":axe7").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(axe7, "axe7");
+		
+		
+		scythe8 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon8").setTextureName(Reference.MOD_ID + ":8").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(scythe8, "scythe8");
+		
+		
+		scythe9 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon9").setTextureName(Reference.MOD_ID + ":scythe9").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(scythe9, "scythe9");
+		
+		
+		axe10 = new Sword(deltaniumT).setUnlocalizedName("rpgweapon10").setTextureName(Reference.MOD_ID + ":axe10").setCreativeTab(DeltaMod.DeltaRPG);
+		GameRegistry.registerItem(axe10, "axe10");
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		sword100 = new Sword(delakiteT).setUnlocalizedName("rpgweapon").setTextureName(Reference.MOD_ID + ":sword100").setCreativeTab(DeltaMod.DeltaRPG);
+		//GameRegistry.registerItem(sword100, "sword100");
+	//
+	
+		chestradar = new Item().setUnlocalizedName("chestradar").setTextureName(Reference.MOD_ID + ":radar").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(chestradar, "chestradar");
+		
+		
+		
+		
+		
+		
+		// 														MAJ NOEL
+			
+			christmas_key = new Item().setUnlocalizedName("christmas_key").setTextureName(Reference.MOD_ID + ":christmas_key").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmas_key, "christmas_key");
+			christmasdeltanium_nugget = new Item().setUnlocalizedName("christmasdeltanium_nugget").setTextureName(Reference.MOD_ID + ":christmasdeltanium_nugget").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_nugget, "christmasdeltanium_nugget");
+			christmasdeltanium_helmet = new Armor(deltaniumA, 0).setUnlocalizedName("christmasdeltanium_helmet").setTextureName(Reference.MOD_ID + ":christmasdeltanium_helmet").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_helmet, "christmasdeltanium_helmet");
+			christmasdeltanium_chestplate = new Armor(deltaniumA, 1).setUnlocalizedName("christmasdeltanium_chestplate").setTextureName(Reference.MOD_ID + ":christmasdeltanium_chestplate").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_chestplate, "christmasdeltanium_chestplate");
+			christmasdeltanium_leggings = new Armor(deltaniumA, 2).setUnlocalizedName("christmasdeltanium_leggings").setTextureName(Reference.MOD_ID + ":christmasdeltanium_leggings").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_leggings, "christmasdeltanium_leggings");
+			christmasdeltanium_boots = new Armor(deltaniumA, 3).setUnlocalizedName("christmasdeltanium_boots").setTextureName(Reference.MOD_ID + ":christmasdeltanium_boots").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_boots, "christmasdeltanium_boots");
+			christmasdeltanium_sword = new Sword(deltaniumT).setUnlocalizedName("christmasdeltanium_sword").setTextureName(Reference.MOD_ID + ":christmasdeltanium_sword").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_sword, "christmasdeltanium_sword");
+			christmasdeltanium_axe = new Axe(deltaniumT).setUnlocalizedName("christmasdeltanium_axe").setTextureName(Reference.MOD_ID + ":christmasdeltanium_axe").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_axe, "christmasdeltanium_axe");
+			christmasdeltanium_pickaxe = new Pickaxe(deltaniumT).setUnlocalizedName("christmasdeltanium_pickaxe").setTextureName(Reference.MOD_ID + ":christmasdeltanium_pickaxe").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_pickaxe, "christmasdeltanium_pickaxe");
+			christmasdeltanium_shovel = new Shovel(deltaniumT).setUnlocalizedName("christmasdeltanium_shovel").setTextureName(Reference.MOD_ID + ":christmasdeltanium_shovel").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(christmasdeltanium_shovel, "christmasdeltanium_shovel");
+			sucredorge = new DeltaniumApple(4, false).setAlwaysEdible().setUnlocalizedName("sucredorge").setTextureName(Reference.MOD_ID + ":sucredorge").setCreativeTab(DeltaMod.Delta);
+			GameRegistry.registerItem(sucredorge, "sucredorge");
+		christmasdeltanium = new Item().setUnlocalizedName("christmasdeltanium").setTextureName(Reference.MOD_ID + ":christmasdeltanium").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(christmasdeltanium, "christmasdeltanium");
+		GameRegistry.addSmelting(BlockMod.christmasdeltanium_ore, new ItemStack(christmasdeltanium_nugget, 1), 5.0F);
+		GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.christmasdeltanium, 9), new Object[] { BlockMod.christmasdeltanium_block });
+
+		
+		
+		
+		
+		
+
+		
+	// 								MOD
+		
+		
+		couronne = new Armor(deltaniumA, 0).setUnlocalizedName("couronne").setTextureName(Reference.MOD_ID + ":couronne").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(couronne, "couronne");
+		
+		
+		couronne_roi = new Armor(deltaniumA, 0).setUnlocalizedName("couronne_roi").setTextureName(Reference.MOD_ID + ":couronne_roi").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(couronne_roi, "couronne_roi");
+		
+		gemme= new Item().setUnlocalizedName("gemme").setTextureName(Reference.MOD_ID + ":gemme").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(gemme, "gemme");
+		
+		deltanium_apple = new DeltaniumApple(4, false).setAlwaysEdible().setUnlocalizedName("deltanium_apple").setTextureName(Reference.MOD_ID + ":deltanium_apple").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_apple, "deltanium_apple");
+		tungstene_apple = new TungsteneApple(4, false).setAlwaysEdible().setUnlocalizedName("tungstene_apple").setTextureName(Reference.MOD_ID + ":tungstene_apple").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_apple, "tungstene_apple");
+		
+		
+		speed_ring = new Ring().setUnlocalizedName("speed_ring").setTextureName(Reference.MOD_ID + ":speed_ring").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(speed_ring, "speed_ring");
+		strenght_ring = new Ring().setUnlocalizedName("strenght_ring").setTextureName(Reference.MOD_ID + ":strenght_ring").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(strenght_ring, "strenght_ring");
+		heal_ring = new Ring().setUnlocalizedName("heal_ring").setTextureName(Reference.MOD_ID + ":heal_ring").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(heal_ring, "heal_ring");
+		activated_universe_ring = new Ring().setUnlocalizedName("universe_ring").setTextureName(Reference.MOD_ID + ":universe_ring").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(activated_universe_ring, "activated_universe_ring");
+		
+		
+		delakite_halfingot = new Item().setUnlocalizedName("delakite_halfingot").setTextureName(Reference.MOD_ID + ":delakite_halfingot").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_halfingot, "delakite_halfingot");
+		key_0 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_0").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_0, "key_0");
+		key_1 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_1").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_1, "key_1");
+		key_2 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_2").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_2, "key_2");
+		key_3 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_3").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_3, "key_3");
+		key_4 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_4").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_4, "key_4");
+		key_5 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_5").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_5, "key_5");
+		key_6 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_6").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_6, "key_6");
+		key_7 = new Item().setUnlocalizedName("key").setTextureName(Reference.MOD_ID + ":key_7").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(key_7, "key_7");
+		
+		
+		renforced_deltanium = new Item().setUnlocalizedName("renforced_deltanium").setTextureName(Reference.MOD_ID + ":renforced_deltanium").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(renforced_deltanium, "renforced_deltanium");
+		dynamite = new Dynamite().setUnlocalizedName("dynamite").setTextureName(Reference.MOD_ID + ":dynamite").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(dynamite, "dynamite");
+		universe_ring = new Item().setUnlocalizedName("universe_ring0").setTextureName(Reference.MOD_ID + ":universe_ring0").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(universe_ring, "universe_ring");
+		
+		ring = new Item().setUnlocalizedName("ring").setTextureName(Reference.MOD_ID + ":ring").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(ring, "ring");
+		
+		speed_orb = new Item().setUnlocalizedName("speed_orb").setTextureName(Reference.MOD_ID + ":speed_orb").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(speed_orb, "speed_orb");
+		strenght_orb = new Item().setUnlocalizedName("strenght_orb").setTextureName(Reference.MOD_ID + ":strenght_orb").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(strenght_orb, "strenght_orb");
+		heal_orb = new Item().setUnlocalizedName("heal_orb").setTextureName(Reference.MOD_ID + ":heal_orb").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(heal_orb, "heal_orb");
+		
+		
+		delakite_sword = new Sword(delakiteT).setUnlocalizedName("delakite_sword").setTextureName(Reference.MOD_ID + ":delakite_sword").setCreativeTab(DeltaMod.Delta);
+		deltanium_sword = new Sword(deltaniumT).setUnlocalizedName("deltanium_sword").setTextureName(Reference.MOD_ID + ":deltanium_sword").setCreativeTab(DeltaMod.Delta);
+		tungstene_sword = new Sword(tungsteneT).setUnlocalizedName("tungstene_sword").setTextureName(Reference.MOD_ID + ":tungstene_sword").setCreativeTab(DeltaMod.Delta);
+		iridium_sword = new Sword(iridiumT).setUnlocalizedName("iridium_sword").setTextureName(Reference.MOD_ID + ":iridium_sword").setCreativeTab(DeltaMod.Delta);
+		rubis_sword = new Sword(rubisT).setUnlocalizedName("rubis_sword").setTextureName(Reference.MOD_ID + ":rubis_sword").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_sword, "delakite_sword");
+		GameRegistry.registerItem(deltanium_sword, "deltanium_sword");
+		GameRegistry.registerItem(tungstene_sword, "tungstene_sword");
+		GameRegistry.registerItem(iridium_sword, "iridium_sword");
+		GameRegistry.registerItem(rubis_sword, "rubis_sword");
+		
+		deltanium_pickaxe = new Pickaxe(deltaniumT).setUnlocalizedName("deltanium_pickaxe").setTextureName(Reference.MOD_ID + ":deltanium_pickaxe").setCreativeTab(DeltaMod.Delta);
+		tungstene_pickaxe = new Pickaxe(tungsteneT).setUnlocalizedName("tungstene_pickaxe").setTextureName(Reference.MOD_ID + ":tungstene_pickaxe").setCreativeTab(DeltaMod.Delta);
+		iridium_pickaxe = new Pickaxe(iridiumT).setUnlocalizedName("iridium_pickaxe").setTextureName(Reference.MOD_ID + ":iridium_pickaxe").setCreativeTab(DeltaMod.Delta);
+		rubis_pickaxe = new Pickaxe(rubisT).setUnlocalizedName("rubis_pickaxe").setTextureName(Reference.MOD_ID + ":rubis_pickaxe").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_pickaxe, "deltanium_pickaxe");
+		GameRegistry.registerItem(tungstene_pickaxe, "tungstene_pickaxe");
+		GameRegistry.registerItem(iridium_pickaxe, "iridium_pickaxe");
+		GameRegistry.registerItem(rubis_pickaxe, "rubis_pickaxe");
+		
+		deltanium_axe = new Axe(deltaniumT).setUnlocalizedName("deltanium_axe").setTextureName(Reference.MOD_ID + ":deltanium_axe").setCreativeTab(DeltaMod.Delta);
+		tungstene_axe = new Axe(tungsteneT).setUnlocalizedName("tungstene_axe").setTextureName(Reference.MOD_ID + ":tungstene_axe").setCreativeTab(DeltaMod.Delta);
+		iridium_axe = new Axe(iridiumT).setUnlocalizedName("iridium_axe").setTextureName(Reference.MOD_ID + ":iridium_axe").setCreativeTab(DeltaMod.Delta);
+		rubis_axe = new Axe(rubisT).setUnlocalizedName("rubis_axe").setTextureName(Reference.MOD_ID + ":rubis_axe").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_axe, "deltanium_axe");
+		GameRegistry.registerItem(tungstene_axe, "tungstene_axe");
+		GameRegistry.registerItem(iridium_axe, "iridium_axe");
+		GameRegistry.registerItem(rubis_axe, "rubis_axe");
+		
+		deltanium_shovel = new Shovel(deltaniumT).setUnlocalizedName("deltanium_shovel").setTextureName(Reference.MOD_ID + ":deltanium_shovel").setCreativeTab(DeltaMod.Delta);
+		tungstene_shovel = new Shovel(tungsteneT).setUnlocalizedName("tungstene_shovel").setTextureName(Reference.MOD_ID + ":tungstene_shovel").setCreativeTab(DeltaMod.Delta);
+		iridium_shovel = new Shovel(iridiumT).setUnlocalizedName("iridium_shovel").setTextureName(Reference.MOD_ID + ":iridium_shovel").setCreativeTab(DeltaMod.Delta);
+		rubis_shovel = new Shovel(rubisT).setUnlocalizedName("rubis_shovel").setTextureName(Reference.MOD_ID + ":rubis_shovel").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_shovel, "deltanium_shovel");
+		GameRegistry.registerItem(tungstene_shovel, "tungstene_shovel");
+		GameRegistry.registerItem(iridium_shovel, "iridium_shovel");
+		GameRegistry.registerItem(rubis_shovel, "rubis_shovel");
+		
+		delakite_multitool = new Multitool(delakiteMultitool).setUnlocalizedName("delakite_multitool").setTextureName(Reference.MOD_ID + ":delakite_multitool").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_multitool, "delakite_multitool");
+		
+		
+		delakite_helmet = new Armor(delakiteA, 0).setUnlocalizedName("delakite_helmet").setTextureName(Reference.MOD_ID +":delakite_helmet").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_helmet, "delakite_helmet");
+		delakite_chestplate = new Armor(delakiteA, 1).setUnlocalizedName("delakite_chestplate").setTextureName(Reference.MOD_ID +":delakite_chestplate").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_chestplate, "delakite_chestplate");
+		delakite_leggings = new Armor(delakiteA, 2).setUnlocalizedName("delakite_leggings").setTextureName(Reference.MOD_ID +":delakite_leggings").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_leggings, "delakite_leggings");
+		delakite_boots = new Armor(delakiteA, 3).setUnlocalizedName("delakite_boots").setTextureName(Reference.MOD_ID +":delakite_boots").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_boots, "delakite_boots");
+		
+		deltanium_helmet = new Armor(deltaniumA, 0).setUnlocalizedName("deltanium_helmet").setTextureName(Reference.MOD_ID +":deltanium_helmet").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_helmet, "deltanium_helmet");
+		deltanium_chestplate = new Armor(deltaniumA, 1).setUnlocalizedName("deltanium_chestplate").setTextureName(Reference.MOD_ID +":deltanium_chestplate").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_chestplate, "deltanium_chestplate");
+		deltanium_leggings = new Armor(deltaniumA, 2).setUnlocalizedName("deltanium_leggings").setTextureName(Reference.MOD_ID +":deltanium_leggings").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_leggings, "deltanium_leggings");
+		deltanium_boots = new Armor(deltaniumA, 3).setUnlocalizedName("deltanium_boots").setTextureName(Reference.MOD_ID +":deltanium_boots").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_boots, "deltanium_boots");
+		
+		tungstene_helmet = new Armor(tungsteneA, 0).setUnlocalizedName("tungstene_helmet").setTextureName(Reference.MOD_ID +":tungstene_helmet").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_helmet, "tungstene_helmet");
+		tungstene_chestplate = new Armor(tungsteneA, 1).setUnlocalizedName("tungstene_chestplate").setTextureName(Reference.MOD_ID +":tungstene_chestplate").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_chestplate, "tungstene_chestplate");
+		tungstene_leggings = new Armor(tungsteneA, 2).setUnlocalizedName("tungstene_leggings").setTextureName(Reference.MOD_ID +":tungstene_leggings").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_leggings, "tungstene_leggings");
+		tungstene_boots = new Armor(tungsteneA, 3).setUnlocalizedName("tungstene_boots").setTextureName(Reference.MOD_ID +":tungstene_boots").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_boots, "tungstene_boots");
+		
+		iridium_helmet = new Armor(iridiumA, 0).setUnlocalizedName("iridium_helmet").setTextureName(Reference.MOD_ID +":iridium_helmet").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium_helmet, "iridium_helmet");
+		iridium_chestplate = new Armor(iridiumA, 1).setUnlocalizedName("iridium_chestplate").setTextureName(Reference.MOD_ID +":iridium_chestplate").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium_chestplate, "iridium_chestplate");
+		iridium_leggings = new Armor(iridiumA, 2).setUnlocalizedName("iridium_leggings").setTextureName(Reference.MOD_ID +":iridium_leggings").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium_leggings, "iridium_leggings");
+		iridium_boots = new Armor(iridiumA, 3).setUnlocalizedName("iridium_boots").setTextureName(Reference.MOD_ID +":iridium_boots").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium_boots, "iridium_boots");
+		
+		rubis_helmet = new Armor(rubisA, 0).setUnlocalizedName("rubis_helmet").setTextureName(Reference.MOD_ID +":rubis_helmet").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis_helmet, "rubis_helmet");
+		rubis_chestplate = new Armor(rubisA, 1).setUnlocalizedName("rubis_chestplate").setTextureName(Reference.MOD_ID +":rubis_chestplate").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis_chestplate, "rubis_chestplate");
+		rubis_leggings = new Armor(rubisA, 2).setUnlocalizedName("rubis_leggings").setTextureName(Reference.MOD_ID +":rubis_leggings").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis_leggings, "rubis_leggings");
+		rubis_boots = new Armor(rubisA, 3).setUnlocalizedName("rubis_boots").setTextureName(Reference.MOD_ID +":rubis_boots").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis_boots, "rubis_boots");
+		
+		
+		delakite = new Item().setUnlocalizedName("delakite").setTextureName(Reference.MOD_ID + ":delakite").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite, "delakite");
+		
+		deltanium = new Item().setUnlocalizedName("deltanium").setTextureName(Reference.MOD_ID + ":deltanium").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium, "deltanium");
+		GameRegistry.addSmelting(BlockMod.deltanium_ore, new ItemStack(deltanium, 1), 5.0F);
+		
+		tungstene = new Item().setUnlocalizedName("tungstene").setTextureName(Reference.MOD_ID + ":tungstene").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene, "tungstene");
+		GameRegistry.addSmelting(BlockMod.tungstene_ore, new ItemStack(tungstene, 1), 5.0F);
+		
+		iridium = new Item().setUnlocalizedName("iridium").setTextureName(Reference.MOD_ID + ":iridium").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium, "iridium");
+		GameRegistry.addSmelting(BlockMod.iridium_ore, new ItemStack(iridium, 1), 5.0F);
+		
+		rubis = new Item().setUnlocalizedName("rubis").setTextureName(Reference.MOD_ID + ":rubis").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis, "rubis");
+		GameRegistry.addSmelting(BlockMod.rubis_ore, new ItemStack(rubis, 1), 5.0F);
+		
+		delakite_nugget = new Item().setUnlocalizedName("delakite_nugget").setTextureName(Reference.MOD_ID + ":delakite_nugget").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(delakite_nugget, "delakite_nugget");
+		
+		
+		deltanium_nugget = new Item().setUnlocalizedName("deltanium_nugget").setTextureName(Reference.MOD_ID + ":deltanium_nugget").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(deltanium_nugget, "deltanium_nugget");
+		
+		
+		tungstene_nugget = new Item().setUnlocalizedName("tungstene_nugget").setTextureName(Reference.MOD_ID + ":tungstene_nugget").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(tungstene_nugget, "tungstene_nugget");
+		
+		
+		iridium_nugget = new Item().setUnlocalizedName("iridium_nugget").setTextureName(Reference.MOD_ID + ":iridium_nugget").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(iridium_nugget, "iridium_nugget");
+		
+		
+		rubis_nugget = new Item().setUnlocalizedName("rubis_nugget").setTextureName(Reference.MOD_ID + ":rubis_nugget").setCreativeTab(DeltaMod.Delta);
+		GameRegistry.registerItem(rubis_nugget, "rubis_nugget");
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.book_duplicator, 1), new Object[] { "DOD", "RBR", "DOD", Character.valueOf('D'), ItemMod.deltanium, Character.valueOf('B'), Items.book, Character.valueOf('R'), ItemMod.renforced_deltanium, Character.valueOf('O'), Blocks.obsidian });
+
+	GameRegistry.addRecipe(new ItemStack(ItemMod.speed_ring, 1), new Object[] {"DOD", " R ", "   ", 'D', ItemMod.deltanium, 'O', ItemMod.speed_orb, 'R', ItemMod.ring});
+		GameRegistry.addRecipe(new ItemStack(ItemMod.strenght_ring, 1), new Object[] {"DOD", " R ", "   ", 'D', ItemMod.deltanium, 'O', ItemMod.strenght_ring, 'R', ItemMod.ring});
+		GameRegistry.addRecipe(new ItemStack(ItemMod.heal_ring, 1), new Object[] {"DOD", " R ", "   ", 'D', ItemMod.deltanium, 'O', ItemMod.heal_ring, 'R', ItemMod.ring});
+		
+		GameRegistry.addRecipe(new ItemStack(ItemMod.speed_orb, 1), new Object[] {" D ", "DOD", " D ", 'D', ItemMod.deltanium, 'O', Items.sugar});
+		GameRegistry.addRecipe(new ItemStack(ItemMod.strenght_orb, 1), new Object[] {" D ", "DOD", " D ", 'D', ItemMod.deltanium, 'O', Items.blaze_rod});
+		GameRegistry.addRecipe(new ItemStack(ItemMod.heal_orb, 1), new Object[] {" D ", "DOD", " D ", 'D', ItemMod.deltanium, 'O', Items.speckled_melon});
+		
+		GameRegistry.addRecipe(new ItemStack(ItemMod.universe_ring, 1), new Object[] {"DND", "NRN", "DND", 'D', BlockMod.deltanium_block, 'N', ItemMod.delakite_nugget, 'R', ItemMod.ring});
+		GameRegistry.addRecipe(new ItemStack(ItemMod.activated_universe_ring, 1), new Object[] {"FNS", " R ", " V ", 'F', ItemMod.strenght_orb, 'S', ItemMod.speed_orb, 'V', ItemMod.heal_orb, 'N', ItemMod.delakite_nugget, 'R', ItemMod.universe_ring});
+		
+
+		GameRegistry.addRecipe(new ItemStack(ItemMod.ring, 1), new Object[] { "DTD", "TRT", "DTD", Character.valueOf('D'), ItemMod.deltanium, Character.valueOf('T'), ItemMod.tungstene, Character.valueOf('R'), ItemMod.renforced_deltanium });
+
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.dynamite, 4), new Object[] { "DTD", " T ", " T ",Character.valueOf('T'), Blocks.tnt, Character.valueOf('D'), ItemMod.deltanium });
+	   GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_apple, 1), new Object[] { "###", "#A#", "###", Character.valueOf('#'), ItemMod.deltanium, Character.valueOf('A'), Items.apple });
+	   GameRegistry.addRecipe(new ItemStack(ItemMod.sucredorge, 1), new Object[] { "###", "#A#", "###", Character.valueOf('#'), ItemMod.christmasdeltanium, Character.valueOf('A'), Items.apple });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_apple, 1), new Object[] { "###", "#A#", "###", Character.valueOf('#'), ItemMod.tungstene, Character.valueOf('A'), Items.apple });
+	 /*   GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_apple, 1), new Object[] { "###", "#A#", "###", Character.valueOf('#'), ItemMod.iridium, Character.valueOf('A'), Items.field_151034_e });*/
+	   // GameRegistry.addRecipe(new ItemStack(ItemMod.backpack, 1), new Object[] { "###", "# #", "###", Character.valueOf('#'), ItemMod.deltanium_leather });
+	  /*  GameRegistry.addRecipe(new ItemStack(ItemMod.double_dynamite, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.dynamite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.triple_dynamite, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.double_dynamite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.sodalite_dynamite, 1), new Object[] { "#S#", "S#S", "#S#", Character.valueOf('S'), ItemMod.sodalite_nugget, Character.valueOf('#'), ItemMod.triple_dynamite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_leather, 8), new Object[] { "###", "#D#", "###", Character.valueOf('#'), Items.field_151116_aA, Character.valueOf('D'), ItemMod.deltanium });*/
+
+	   /* GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.jump_ring, 1), new Object[] { ItemMod.ring, ItemMod.deltanium, ItemMod.jump_orb });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.haste_ring, 1), new Object[] { ItemMod.ring, ItemMod.deltanium, ItemMod.haste_orb });*/
+	    //GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.speed_ring, 1), new Object[] { ItemMod.deltanium});
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.chisel, 1), new Object[] { ItemMod.deltanium, Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite, 1), new Object[] { "## ", "## ", "   ", Character.valueOf('#'), ItemMod.delakite_halfingot });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite, 1), new Object[] { " ##", " ##", "   ", Character.valueOf('#'), ItemMod.delakite_halfingot });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite, 1), new Object[] { "   ", "## ", "## ", Character.valueOf('#'), ItemMod.delakite_halfingot });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite, 1), new Object[] { "   ", " ##", " ##", Character.valueOf('#'), ItemMod.delakite_halfingot });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.christmasdeltanium, 9), new Object[] { BlockMod.christmasdeltanium_block });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.deltanium, 9), new Object[] { BlockMod.deltanium_block });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.tungstene, 9), new Object[] { BlockMod.tungstene_block });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.iridium, 9), new Object[] { BlockMod.iridium_block });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.rubis, 9), new Object[] { BlockMod.rubis_block });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.couronne, 1), new Object[] { ItemMod.deltanium_helmet, BlockMod.deltanium_block });
+	    
+	 /*  GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.diamond_seeds, 4), new Object[] { Items.field_151045_i, Items.field_151045_i, Items.field_151045_i, Items.field_151045_i, Items.field_151014_N });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.obsidian_seeds, 4), new Object[] { Blocks.field_150343_Z, Blocks.field_150343_Z, Blocks.field_150343_Z, Blocks.field_150343_Z, ItemMod.diamond_seeds });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.rubis_seeds, 4), new Object[] { ItemMod.rubis, ItemMod.rubis, ItemMod.rubis, ItemMod.rubis, ItemMod.diamond_seeds });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.iridium_seeds, 4), new Object[] { ItemMod.iridium, ItemMod.iridium, ItemMod.iridium, ItemMod.iridium, ItemMod.rubis_seeds });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.tungstene_seeds, 4), new Object[] { ItemMod.tungstene, ItemMod.tungstene, ItemMod.tungstene, ItemMod.tungstene, ItemMod.iridium_seeds });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.deltanium_seeds, 4), new Object[] { ItemMod.deltanium, ItemMod.deltanium, ItemMod.deltanium, ItemMod.deltanium, ItemMod.tungstene_seeds });
+	    GameRegistry.addShapelessRecipe(new ItemStack(ItemMod.sodalite_seeds, 4), new Object[] { ItemMod.sodalite, ItemMod.sodalite, ItemMod.sodalite, ItemMod.sodalite, ItemMod.deltanium_seeds });
+	    
+	    GameRegistry.addRecipe(new ItemStack(Blocks.field_150343_Z, 4), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.obsidian_nugget });
+	    GameRegistry.addRecipe(new ItemStack(Items.field_151045_i, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.diamond_nugget });*/
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.rubis_nugget });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.iridium_nugget });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.tungstene_nugget });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.deltanium_nugget });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.christmasdeltanium_nugget });
+	    
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.christmasdeltanium_block, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.christmasdeltanium });
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.deltanium_block, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.deltanium });
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.tungstene_block, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.tungstene });
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.iridium_block, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.iridium });
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.rubis_block, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.rubis });
+	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.christmasdeltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.deltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.tungstene, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.iridium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.rubis, Character.valueOf('B'), Items.stick });
+	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_pickaxe, 1), new Object[] { "###", " B ", " B ", Character.valueOf('#'), ItemMod.christmasdeltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_pickaxe, 1), new Object[] { "###", " B ", " B ", Character.valueOf('#'), ItemMod.deltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_pickaxe, 1), new Object[] { "###", " B ", " B ", Character.valueOf('#'), ItemMod.tungstene, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_pickaxe, 1), new Object[] { "###", " B ", " B ", Character.valueOf('#'), ItemMod.iridium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_pickaxe, 1), new Object[] { "###", " B ", " B ", Character.valueOf('#'), ItemMod.rubis, Character.valueOf('B'), Items.stick });
+	    	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_axe, 1), new Object[] { " ##", " B#", " B ", Character.valueOf('#'), ItemMod.christmasdeltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_axe, 1), new Object[] { " ##", " B#", " B ", Character.valueOf('#'), ItemMod.deltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_axe, 1), new Object[] { " ##", " B#", " B ", Character.valueOf('#'), ItemMod.tungstene, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_axe, 1), new Object[] { " ##", " B#", " B ", Character.valueOf('#'), ItemMod.iridium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_axe, 1), new Object[] { " ##", " B#", " B ", Character.valueOf('#'), ItemMod.rubis, Character.valueOf('B'), Items.stick });
+	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_shovel, 1), new Object[] { " # ", " B ", " B ", Character.valueOf('#'), ItemMod.christmasdeltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_shovel, 1), new Object[] { " # ", " B ", " B ", Character.valueOf('#'), ItemMod.deltanium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_shovel, 1), new Object[] { " # ", " B ", " B ", Character.valueOf('#'), ItemMod.tungstene, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_shovel, 1), new Object[] { " # ", " B ", " B ", Character.valueOf('#'), ItemMod.iridium, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_shovel, 1), new Object[] { " # ", " B ", " B ", Character.valueOf('#'), ItemMod.rubis, Character.valueOf('B'), Items.stick });
+	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.christmasdeltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.deltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.tungstene });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.iridium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.rubis });
+	    
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.christmasdeltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.deltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.tungstene });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.iridium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.rubis });
+
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.christmasdeltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.deltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.tungstene });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.iridium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.rubis });
+
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.christmasdeltanium_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.christmasdeltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.deltanium_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.deltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.tungstene_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.tungstene });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.iridium_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.iridium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.rubis_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.rubis });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_nugget, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.renforced_deltanium });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.renforced_deltanium, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), BlockMod.deltanium_block });
+
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_multitool, 1), new Object[] { "###", "#B#", " B ", Character.valueOf('#'), ItemMod.delakite, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_sword, 1), new Object[] { " # ", " # ", " B ", Character.valueOf('#'), ItemMod.delakite, Character.valueOf('B'), Items.stick });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_helmet, 1), new Object[] { "###", "# #", "   ", Character.valueOf('#'), ItemMod.delakite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_chestplate, 1), new Object[] { "# #", "###", "###", Character.valueOf('#'), ItemMod.delakite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_leggings, 1), new Object[] { "###", "# #", "# #", Character.valueOf('#'), ItemMod.delakite });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_boots, 1), new Object[] { "   ", "# #", "# #", Character.valueOf('#'), ItemMod.delakite });
+	    GameRegistry.addRecipe(new ItemStack(BlockMod.xray_block, 1), new Object[] { "###", "#B#", "###", Character.valueOf('B'), ItemMod.renforced_deltanium, Character.valueOf('#'), Blocks.glass });
+	    GameRegistry.addRecipe(new ItemStack(ItemMod.delakite_halfingot, 1), new Object[] { "###", "###", "###", Character.valueOf('#'), ItemMod.delakite_nugget });
+	}
+	
+}

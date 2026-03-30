@@ -1,0 +1,28 @@
+package fr.mod.luvastv.items;
+ 
+import net.minecraft.creativetab.CreativeTabs;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.projectile.EntitySnowball;
+import net.minecraft.item.Item;
+import net.minecraft.item.ItemStack;
+import net.minecraft.world.World;
+ 
+public class Dynamite extends Item
+{
+    public Dynamite()
+    {
+        this.maxStackSize = 16;
+    }
+    public ItemStack onItemRightClick(ItemStack stack, World world, EntityPlayer player)
+    {
+        world.playSoundAtEntity(player, "random.tnt", 0.5F, 0.8F / (itemRand.nextFloat() * 0.4F + 0.8F));
+ 
+        if (!world.isRemote)
+        {
+            
+            stack.stackSize--;
+        }
+ 
+        return stack;
+    }
+}

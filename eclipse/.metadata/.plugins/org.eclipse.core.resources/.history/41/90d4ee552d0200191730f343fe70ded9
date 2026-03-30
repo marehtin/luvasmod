@@ -1,0 +1,12 @@
+package fr.mod.luvastv.blocks;
+
+import net.minecraft.block.Block;
+import net.minecraft.block.BlockWall;
+
+public class Fence extends BlockFence {
+
+	public Fence(Block p_i45435_1_) {
+		super(p_i45435_1_);
+	}
+
+}

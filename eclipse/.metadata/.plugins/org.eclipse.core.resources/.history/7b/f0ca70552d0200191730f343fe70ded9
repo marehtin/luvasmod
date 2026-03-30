@@ -1,0 +1,79 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import fr.mod.luvastv.blocks.BlockBasic;
+import fr.mod.luvastv.blocks.BlockWallMod;
+import fr.mod.luvastv.blocks.Bushtest;
+import fr.mod.luvastv.blocks.LightBlock;
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import net.minecraft.block.Block;
+import net.minecraft.block.Block.SoundType;
+import net.minecraft.block.BlockFlower;
+import net.minecraft.block.BlockFurnace;
+import net.minecraft.block.material.Material;
+import net.minecraft.init.Blocks;
+
+public class BlockMod 
+{
+	public static Block luvasite_ore, luvasite_block, rubis_ore, rubis_block, saphir_ore, saphir_block, renforced_obsidian, crate, cherrywood, lightblock,
+	amethyst_ore, amethyst_block, adamantium_ore, adamantium_block, citrine_ore, citrine_block, topaze_ore, topaze_block,
+	quartz_wall;
+	
+	public static void init()
+	{
+		
+		quartz_wall = new BlockWallMod(Blocks.quartz_block).setBlockName("wall").setBlockTextureName("quartz").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(quartz_wall, quartz_wall.getUnlocalizedName().substring(5));
+
+		
+		cherrywood = new BlockBasic(Material.leaves).setHardness(0).setBlockName("cherrywood").setStepSound(Block.soundTypeGrass).setBlockTextureName(Reference.MOD_ID + ":cherrywood").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(cherrywood, cherrywood.getUnlocalizedName().substring(5));
+		lightblock = new LightBlock(Material.rock).setHardness(5).setLightLevel(1.0F).setBlockTextureName(Reference.MOD_ID + ":lightblock").setBlockName("lightblock").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(lightblock, lightblock.getUnlocalizedName().substring(5));
+		crate = new BlockBasic(Material.rock).setHardness(5).setBlockName("crate").setBlockTextureName(Reference.MOD_ID + ":crate").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(crate, crate.getUnlocalizedName().substring(5));
+		luvasite_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("luvasite_ore").setBlockTextureName(Reference.MOD_ID + ":luvasite_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(luvasite_ore, luvasite_ore.getUnlocalizedName().substring(5));
+		luvasite_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("luvasite_block").setBlockTextureName(Reference.MOD_ID + ":luvasite_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(luvasite_block, luvasite_block.getUnlocalizedName().substring(5));
+		rubis_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("rubis_ore").setBlockTextureName(Reference.MOD_ID + ":rubis_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(rubis_ore, rubis_ore.getUnlocalizedName().substring(5));
+		rubis_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("rubis_block").setBlockTextureName(Reference.MOD_ID + ":rubis_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(rubis_block, rubis_block.getUnlocalizedName().substring(5));
+		saphir_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("saphir_ore").setBlockTextureName(Reference.MOD_ID + ":saphir_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(saphir_ore, saphir_ore.getUnlocalizedName().substring(5));
+		saphir_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("saphir_block").setBlockTextureName(Reference.MOD_ID + ":saphir_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(saphir_block, saphir_block.getUnlocalizedName().substring(5));
+		renforced_obsidian = new BlockBasic(Material.rock).setHardness(5).setBlockName("renforced_obsidian").setBlockTextureName(Reference.MOD_ID + ":renforced_obsidian").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(renforced_obsidian, renforced_obsidian.getUnlocalizedName().substring(5));
+		amethyst_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("amethyst_ore").setBlockTextureName(Reference.MOD_ID + ":amethyst_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(amethyst_ore, amethyst_ore.getUnlocalizedName().substring(5));
+		amethyst_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("amethyst_block").setBlockTextureName(Reference.MOD_ID + ":amethyst_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(amethyst_block, amethyst_block.getUnlocalizedName().substring(5));
+		adamantium_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("adamantium_ore").setBlockTextureName(Reference.MOD_ID + ":adamantium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(adamantium_ore, adamantium_ore.getUnlocalizedName().substring(5));
+		adamantium_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("adamantium_block").setBlockTextureName(Reference.MOD_ID + ":adamantium_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(adamantium_block, adamantium_block.getUnlocalizedName().substring(5));
+		citrine_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("citrine_ore").setBlockTextureName(Reference.MOD_ID + ":citrine_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(citrine_ore, citrine_ore.getUnlocalizedName().substring(5));
+		citrine_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("citrine_block").setBlockTextureName(Reference.MOD_ID + ":citrine_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(citrine_block, citrine_block.getUnlocalizedName().substring(5));
+		topaze_ore = new BlockBasic(Material.rock).setHardness(5).setBlockName("topaze_ore").setBlockTextureName(Reference.MOD_ID + ":topaze_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(topaze_ore, topaze_ore.getUnlocalizedName().substring(5));
+		topaze_block = new BlockBasic(Material.rock).setHardness(5).setBlockName("topaze_block").setBlockTextureName(Reference.MOD_ID + ":topaze_block").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(topaze_block, topaze_block.getUnlocalizedName().substring(5));
+		
+		
+		
+	}
+
+
+	
+
+	public static void register()
+	{
+
+	}
+	
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item value="false" key="isRegEx"/>
+		<item value=".setHardness(3)" key="selection"/>
+		<item value="false" key="casesensitive"/>
+		<item value="false" key="incremental"/>
+		<item value="true" key="wrap"/>
+		<item value="false" key="wholeword"/>
+		<list key="findhistory">
+			<item value=".setHardness(5)"/>
+			<item value="Character.valueOf(&apos;B&apos;)"/>
+			<item value="Character.valueOf(&apos;#&apos;)"/>
+			<item value="addRecipe"/>
+			<item value="field_151055_y"/>
+			<item value="DeltaMod.Chisel"/>
+			<item value="DeltaMod.Delta"/>
+			<item value="DeltaMod.DeltaRPG"/>
+			<item value="DeltaMod.RPG"/>
+			<item value="fr.luvastv.detanium"/>
+			<item value=", 3"/>
+			<item value="luvasite_multitool"/>
+			<item value="dirt"/>
+			<item value="cherry"/>
+			<item value="cherryseed"/>
+		</list>
+		<list key="replacehistory">
+			<item value=".setHardness(3)"/>
+			<item value="&apos;B&apos;"/>
+			<item value="&apos;#&apos;"/>
+			<item value="addShapedRecipe"/>
+			<item value="stick"/>
+			<item value="LuvasMod.tabLUV"/>
+			<item value="fr.mod.luvastv"/>
+			<item value=" "/>
+			<item value="blueberry"/>
+			<item value="blueberry_seed"/>
+			<item value="blueberry_bush_1"/>
+			<item value="blueberry_bush"/>
+			<item value="fraise"/>
+			<item value="strawberry"/>
+			<item value="strawberry1"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item value="284" key="DIALOG_WIDTH"/>
+		<item value="1|Segoe UI|9.0|0|WINDOWS|1|-12|0|0|0|400|0|0|0|1|0|0|0|0|Segoe UI" key="DIALOG_FONT_NAME"/>
+		<item value="391" key="DIALOG_HEIGHT"/>
+		<item value="834" key="DIALOG_X_ORIGIN"/>
+		<item value="333" key="DIALOG_Y_ORIGIN"/>
+	</section>
+</section>

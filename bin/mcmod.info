@@ -1,0 +1,16 @@
+[
+{
+  "modid": "LuvasMod",
+  "name": "LuvasMod",
+  "description": "Mod du Youtubeur LuvasTV",
+  "version": "3.0",
+  "mcversion": "1.7.10",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["LuvasTV"],
+  "credits": "LuvsasTV",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

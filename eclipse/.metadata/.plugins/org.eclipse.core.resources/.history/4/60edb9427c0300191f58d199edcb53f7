@@ -1,0 +1,5 @@
+package fr.mod.luvastv.init;
+
+public class PotionMod extends Potion{
+
+}

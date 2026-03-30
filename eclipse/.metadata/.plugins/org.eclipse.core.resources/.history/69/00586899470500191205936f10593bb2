@@ -1,0 +1,39 @@
+package fr.mod.luvastv.init;
+
+import cpw.mods.fml.common.registry.GameRegistry;
+import fr.mod.luvastv.LuvasMod;
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.blocks.BlockBasic;
+
+import net.minecraftforge.common.util.EnumHelper;
+
+import net.minecraft.block.Block;
+import net.minecraft.block.material.Material;
+
+public class BlockMod {
+
+	public static Block deltanium_ore, tungstene_ore, iridium_ore, rubis_ore;
+
+	
+	
+	
+	;
+	
+	public static void blocks() {
+		
+		
+		deltanium_ore = new BlockBasic(Material.rock, 3).setHardness(5).setBlockName("deltanium_ore").setBlockTextureName(Reference.MOD_ID + ":deltanium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(deltanium_ore, deltanium_ore.getUnlocalizedName().substring(5));
+		
+		tungstene_ore = new BlockBasic(Material.rock, 3).setHardness(5).setBlockName("tungstene_ore").setBlockTextureName(Reference.MOD_ID + ":tungstene_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(tungstene_ore, tungstene_ore.getUnlocalizedName().substring(5));
+		
+		iridium_ore = new BlockBasic(Material.rock, 3).setHardness(5).setBlockName("iridium_ore").setBlockTextureName(Reference.MOD_ID + ":iridium_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(iridium_ore, iridium_ore.getUnlocalizedName().substring(5));
+		
+		rubis_ore = new BlockBasic(Material.rock, 3).setHardness(5).setBlockName("rubis_ore").setBlockTextureName(Reference.MOD_ID + ":rubis_ore").setCreativeTab(LuvasMod.tabLUV);
+		GameRegistry.registerBlock(rubis_ore, rubis_ore.getUnlocalizedName().substring(5));
+		
+		
+	}
+}

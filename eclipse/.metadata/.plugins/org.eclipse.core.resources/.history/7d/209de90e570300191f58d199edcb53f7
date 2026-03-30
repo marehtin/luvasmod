@@ -1,0 +1,16 @@
+package fr.mod.luvastv;
+
+import cpw.mods.fml.common.eventhandler.SubscribeEvent;
+import net.minecraft.entity.EntityLivingBse;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraftforge.event.entity.living.LivingEvent.LivingUpdateEvent;
+
+public class LivingUpdateMod extends LivingUpdateEvent {
+
+	public LivingUpdateMod(EntityLivingBase e) {
+		super(e);
+		
+	}
+
+
+}

@@ -1,0 +1,148 @@
+package fr.mod.luvastv.items;
+
+
+import fr.mod.luvastv.Reference;
+import fr.mod.luvastv.init.ItemMod;
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.ItemArmor;
+import net.minecraft.item.ItemStack;
+import net.minecraft.potion.Potion;
+import net.minecraft.potion.PotionEffect;
+import net.minecraft.world.World;
+
+public class Armor extends ItemArmor
+{
+
+    public Armor(ArmorMaterial material, int metaData)
+    {
+        super(material, 0, metaData);
+    }
+    
+    public String getArmorTexture(ItemStack stack, Entity entity, int slot, String type)
+    {
+        if(stack.getItem() == ItemMod.obsidian_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/obsidian_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.obsidian_helmet || stack.getItem() == ItemMod.obsidian_chestplate || stack.getItem() == ItemMod.obsidian_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/obsidian_layer_1.png";
+        }
+        
+        
+        
+        if(stack.getItem() == ItemMod.rubis_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/rubis_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.rubis_helmet || stack.getItem() == ItemMod.rubis_chestplate || stack.getItem() == ItemMod.rubis_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/rubis_layer_1.png";
+        }
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.saphir_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/saphir_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.saphir_helmet || stack.getItem() == ItemMod.saphir_chestplate || stack.getItem() == ItemMod.saphir_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/saphir_layer_1.png";
+        }
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.luvasite_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/luvasite_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.luvasite_helmet || stack.getItem() == ItemMod.luvasite_chestplate || stack.getItem() == ItemMod.luvasite_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/luvasite_layer_1.png";
+        }
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.thaylium_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/thaylium_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.thaylium_helmet || stack.getItem() == ItemMod.thaylium_chestplate || stack.getItem() == ItemMod.thaylium_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/thaylium_layer_1.png";
+        
+        
+        }
+        
+        if(stack.getItem() == ItemMod.citrine_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/citrine_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.citrine_helmet || stack.getItem() == ItemMod.citrine_chestplate || stack.getItem() == ItemMod.citrine_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/citrine_layer_1.png";
+        
+        }
+        
+        if(stack.getItem() == ItemMod.adamantium_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/adamantium_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.adamantium_helmet || stack.getItem() == ItemMod.adamantium_chestplate || stack.getItem() == ItemMod.adamantium_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/adamantium_layer_1.png";
+        
+        }
+        if(stack.getItem() == ItemMod.topaze_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/topaze_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.topaze_helmet || stack.getItem() == ItemMod.topaze_chestplate || stack.getItem() == ItemMod.topaze_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/topaze_layer_1.png";
+        
+        }
+            
+        if(stack.getItem() == ItemMod.emerald_leggings)
+           {
+            return Reference.MOD_ID + ":textures/models/armor/emerald_layer_2.png";
+           }
+           
+        else if(stack.getItem() == ItemMod.emerald_helmet || stack.getItem() == ItemMod.emerald_chestplate || stack.getItem() == ItemMod.emerald_boots)
+            {
+              return Reference.MOD_ID + ":textures/models/armor/emerald_layer_1.png";
+            
+            }
+
+
+        
+        
+        
+        
+        return null;
+    }
+    
+    public void onArmorTick(World world, EntityPlayer player, ItemStack itemStack)
+    {
+      /*  if(this == ItemMod.delakite_helmet)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 1));
+        }
+*/
+        
+        
+    }
+}

@@ -1,0 +1,175 @@
+itemGroup.tabLUV=LuvasMod V3
+
+tile.glowstone_fence.name=Glowstone Fence
+tile.dark_oak_fence.name=Dark Oak Fence
+
+tile.birch_fence.name=Birch Fence
+
+tile.spruce_fence.name=Spruce Fence
+
+tile.acacia_fence.name=Acacia Fence
+
+tile.jungle_fence.name=Jungle Fence
+
+tile.quartz_fence.name=Quartz Fence
+tile.farm.name=Terre Labouree
+item.strawberry_seed.name=Strawberry Seed
+item.thaylium_hammer.name=Thaylium Hammer
+item.god_staff.name=God Staff
+item.god_staff_empty.name=God Staff Empty
+item.cherryseed.name=Cherry Seeds
+item.fraise.name=Strawberry
+
+tile.blueberry_bush_1.name=Blueberry Bush
+
+tile.blueberry_bush.name=Blueberry Bush
+
+item.blueberry.name=Blueberry
+item.blueberry_seed.name=Blueberry Seed
+
+
+tile.strawberry.name=Strawberry Bush
+
+tile.strawberry1.name=Strawberry Bush
+
+
+item.adamantium.name=Adamantium
+item.adamantium_helmet.name=Adamantium Helmet
+item.adamantium_chestplate.name=Adamantium Chestplate
+item.adamantium_leggings.name=Adamantium Leggings
+item.adamantium_boots.name=Adamantium Boots
+item.adamantium_sword.name=Adamantium Sword
+item.adamantium_pickaxe.name=Adamantium Pickaxe
+item.adamantium_axe.name=Adamantium Axe
+item.adamantium_shovel.name=Adamantium Shovel
+tile.adamantium_ore.name=Adamantium Ore
+tile.adamantium_block.name=Adamantium Block
+
+item.amethyst.name=Amethyst
+item.amethyst_helmet.name=Amethyst Helmet
+item.amethyst_chestplate.name=Amethyst Chestplate
+item.amethyst_leggings.name=Amethyst Leggings
+item.amethyst_boots.name=Amethyst Boots
+item.amethyst_sword.name=Amethyst Sword
+item.amethyst_pickaxe.name=Amethyst Pickaxe
+item.amethyst_axe.name=Amethyst Axe
+item.amethyst_shovel.name=Amethyst Shovel
+tile.amethyst_ore.name=Amethyst Ore
+tile.amethyst_block.name=Amethyst Block
+
+
+tile.lightblock.name=Light Block
+tile.portalframe.name=Portal Frame
+tile.portalactivator.name=Portal Activator
+tile.crate.name=Crate
+
+item.topaze.name=Topaze
+item.topaze_helmet.name=Topaze Helmet
+item.topaze_chestplate.name=Topaze Chestplate
+item.topaze_leggings.name=Topaze Leggings
+item.topaze_boots.name=Topaze Boots
+item.topaze_sword.name=Topaze Sword
+item.topaze_pickaxe.name=Topaze Pickaxe
+item.topaze_axe.name=Topaze Axe
+item.topaze_shovel.name=Topaze Shovel
+tile.topaze_ore.name=Topaze Ore
+tile.topaze_block.name=Topaze Block
+
+item.citrine_brute.name=Citrine Brute
+item.citrine_pure.name=Citrine Pure
+item.citrine_helmet.name=Citrine Helmet
+item.citrine_chestplate.name=Citrine Chestplate
+item.citrine_leggings.name=Citrine Leggings
+item.citrine_boots.name=Citrine Boots
+item.citrine_sword.name=Citrine Sword
+item.citrine_pickaxe.name=Citrine Pickaxe
+item.citrine_axe.name=Citrine Axe
+item.citrine_shovel.name=Citrine Shovel
+tile.citrine_ore.name=Citrine Ore
+tile.citrine_block.name=Citrine Block
+
+
+item.emerald_helmet.name=Emerald Helmet
+item.emerald_chestplate.name=Emerald Chestplate
+item.emerald_leggings.name=Emerald Leggings
+item.emerald_boots.name=Emerald Boots
+item.emerald_sword.name=Emerald Sword
+item.emerald_pickaxe.name=Emerald Pickaxe
+item.emerald_axe.name=Emerald Axe
+item.emerald_shovel.name=Emerald Shovel
+
+
+item.thaylium.name=Thaylium
+item.luvasite.name=Luvasite
+item.luvasite_fragment.name=Luvasite Fragment
+item.rubis.name=Rubis
+item.saphir.name=Saphir
+item.cherry.name=Cherry
+item.obsidian_ingot.name=Obsidian Ingot
+item.magma_compressed.name=Magma Compressed
+item.magma_bucket.name=Magma Bucket
+item.renforced_luvasite.name=Renforced Luvasite
+
+tile.luvasite_ore.name=Luvasite Ore
+tile.luvasite_block.name=Luvasite Block
+tile.rubis_ore.name=Rubis Ore
+tile.rubis_block.name=Rubis Block
+tile.cherrywood.name=Cherry Wood
+tile.saphir_ore.name=Saphir Ore
+tile.saphir_block.name=Saphir Block
+tile.renforced_obsidian.name=Renforced Obsidian
+
+
+
+
+item.thaylium_sword.name=Thaylium Sword
+item.thaylium_shovel.name=Thaylium Shovel
+item.thaylium_pickaxe.name=Thaylium Pickaxe
+item.thaylium_axe.name=Thaylium Axe
+
+item.luvasite_sword.name=Luvasite Sword
+item.luvasite_shovel.name=Luvasite Shovel
+item.luvasite_pickaxe.name=Luvasite Pickaxe
+item.luvasite_axe.name=Luvasite Axe
+
+item.rubis_sword.name=Rubis Sword
+item.rubis_shovel.name=Rubis Shovel
+item.rubis_pickaxe.name=Rubis Pickaxe
+item.rubis_axe.name=Rubis Axe
+
+item.saphir_sword.name=Saphir Sword
+item.saphir_shovel.name=Saphir Shovel
+item.saphir_pickaxe.name=Saphir Pickaxe
+item.saphir_axe.name=Saphir Axe
+
+item.obsidian_sword.name=Obsidian Sword
+item.obsidian_shovel.name=Obsidian Shovel
+item.obsidian_pickaxe.name=Obsidian Pickaxe
+item.obsidian_axe.name=Obsidian Axe
+
+
+
+item.thaylium_helmet.name=Thaylium Helmet
+item.thaylium_chestplate.name=Thaylium Chestplate
+item.thaylium_leggings.name=Thaylium Leggings
+item.thaylium_boots.name=Thaylium Boots
+
+item.luvasite_helmet.name=Luvasite Helmet
+item.luvasite_chestplate.name=Luvasite Chestplate
+item.luvasite_leggings.name=Luvasite Leggings
+item.luvasite_boots.name=Luvasite Boots
+
+item.rubis_helmet.name=Rubis Helmet
+item.rubis_chestplate.name=Rubis Chestplate
+item.rubis_leggings.name=Rubis Leggings
+item.rubis_boots.name=Rubis Boots
+
+item.saphir_helmet.name=Saphir Helmet
+item.saphir_chestplate.name=Saphir Chestplate
+item.saphir_leggings.name=Saphir Leggings
+item.saphir_boots.name=Saphir Boots
+
+item.obsidian_helmet.name=Obsidian Helmet
+item.obsidian_chestplate.name=Obsidian Chestplate
+item.obsidian_leggings.name=Obsidian Leggings
+item.obsidian_boots.name=Obsidian Boots

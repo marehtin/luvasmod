@@ -1,0 +1,197 @@
+package fr.mod.luvastv.items;
+
+
+import net.minecraft.entity.Entity;
+import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.item.ItemArmor;
+import net.minecraft.item.ItemStack;
+import net.minecraft.potion.Potion;
+import net.minecraft.potion.PotionEffect;
+import net.minecraft.world.World;
+
+public class Armor extends ItemArmor
+{
+
+    public Armor(ArmorMaterial material, int metaData)
+    {
+        super(material, 0, metaData);
+    }
+    
+   /* public String getArmorTexture(ItemStack stack, Entity entity, int slot, String type)
+    {
+        if(stack.getItem() == ItemMod.delakite_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/delakite_layer_2.png";
+        }
+       
+        else if(stack.getItem() == ItemMod.delakite_helmet || stack.getItem() == ItemMod.delakite_chestplate || stack.getItem() == ItemMod.delakite_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/delakite_layer_1.png";
+        }
+        
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.deltanium_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/deltanium_layer_2.png";
+        }
+        
+        else if(stack.getItem() == ItemMod.deltanium_helmet || stack.getItem() == ItemMod.deltanium_chestplate || stack.getItem() == ItemMod.deltanium_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/deltanium_layer_1.png";
+        }
+        
+        if(stack.getItem() == ItemMod.couronne)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/couronne.png";
+        }
+        if(stack.getItem() == ItemMod.couronne_roi)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/couronne_roi.png";
+        }
+        
+        
+        
+        if(stack.getItem() == ItemMod.christmasdeltanium_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/christmasdeltanium_layer_2.png";
+        }
+        
+        else if(stack.getItem() == ItemMod.christmasdeltanium_helmet || stack.getItem() == ItemMod.christmasdeltanium_chestplate || stack.getItem() == ItemMod.christmasdeltanium_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/christmasdeltanium_layer_1.png";
+        }
+
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.tungstene_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/tungstene_layer_2.png";
+        }
+        
+        else if(stack.getItem() == ItemMod.tungstene_helmet || stack.getItem() == ItemMod.tungstene_chestplate || stack.getItem() == ItemMod.tungstene_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/tungstene_layer_1.png";
+        }
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.iridium_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/iridium_layer_2.png";
+        }
+        
+        else if(stack.getItem() == ItemMod.iridium_helmet || stack.getItem() == ItemMod.iridium_chestplate || stack.getItem() == ItemMod.iridium_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/iridium_layer_1.png";
+        }
+        
+        
+        
+        
+        
+        if(stack.getItem() == ItemMod.rubis_leggings)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/rubis_layer_2.png";
+        }
+        
+        else if(stack.getItem() == ItemMod.rubis_helmet || stack.getItem() == ItemMod.rubis_chestplate || stack.getItem() == ItemMod.rubis_boots)
+        {
+            return Reference.MOD_ID + ":textures/models/armor/rubis_layer_1.png";
+        }
+
+        
+        
+        return null;
+    }
+    
+    public void onArmorTick(World world, EntityPlayer player, ItemStack itemStack)
+    {
+        if(this == ItemMod.delakite_helmet)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 1));
+        }
+        
+        if(this == ItemMod.deltanium_helmet)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 0));
+        }
+        
+        if(this == ItemMod.delakite_chestplate)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.damageBoost.getId(), 660, 0));
+        }
+        
+        if(this == ItemMod.deltanium_chestplate)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.fireResistance.getId(), 660, 0));
+        }
+        
+        if(this == ItemMod.delakite_leggings)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.digSpeed.getId(), 660, 2));
+        }
+        
+        if(this == ItemMod.deltanium_leggings)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.digSpeed.getId(), 660, 1));
+        }
+
+        if(this == ItemMod.delakite_boots)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.moveSpeed.getId(), 660, 1));
+        }
+        
+        if(this == ItemMod.deltanium_boots)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.moveSpeed.getId(), 660, 0));
+        }
+        
+        
+        
+        
+        
+        if(this == ItemMod.christmasdeltanium_helmet)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 0));
+        }
+        if(this == ItemMod.christmasdeltanium_chestplate)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.fireResistance.getId(), 660, 0));
+        }
+        if(this == ItemMod.christmasdeltanium_leggings)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.digSpeed.getId(), 660, 1));
+        }
+        
+        if(this == ItemMod.christmasdeltanium_boots)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.moveSpeed.getId(), 660, 0));
+        }
+        
+        
+        
+        
+        if(this == ItemMod.couronne_roi)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.moveSpeed.getId(), 300, 1));
+            player.addPotionEffect(new PotionEffect(Potion.damageBoost.getId(), 300, 2));
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 0));
+        }
+        
+        if(this == ItemMod.couronne)
+        {
+            player.addPotionEffect(new PotionEffect(Potion.moveSpeed.getId(), 300, 0));
+            player.addPotionEffect(new PotionEffect(Potion.damageBoost.getId(), 300, 1));
+            player.addPotionEffect(new PotionEffect(Potion.nightVision.getId(), 660, 0));
+        }
+
+        
+        
+    }*/
+}
